@@ -1,0 +1,13 @@
+# RiceDO (v1.1 / v1.2). Lesion types such as SpotOnLeaf sit under SymptomCharacteristic,
+# not in the range of hasSymptom, and appear directly inside abnormalityGroup restrictions.
+# Root names differ between v1.1 and v1.2; names not in the loaded file are ignored.
+# Only properties found in both versions are listed: the proposer also adds two
+# hasShapeOf... sub-properties that exist only in v1.2 and give the same assessments.
+name: RiceDO
+features:
+  hasSymptom: {properties: [hasSymptom], roots: [SymptomAbnormality, Symptom, SymptomCharacteristic]}
+  hasShape:   {properties: [hasShape], roots: [ShapeAbnormality, Shape]}
+  hasColor:   {properties: [hasColor], roots: [ColorAbnormality, Color]}
+group_properties: [abnormalityGroup]
+disease_root: [RiceDisease, PlantDisease]   # v1.2, v1.1
+conjunction_in_filler: or                   # 'hasColor some (Brown and DarkBrown)' means alternatives

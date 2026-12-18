@@ -1,0 +1,8 @@
+# CQ14. How was each TCAV concept / class name linked to the ontology, and which
+# links were made by a weak rule and still need review?
+PREFIX oa: <https://w3id.org/ontoaudit#>
+
+SELECT ?kind ?name ?target ?method ?score ?review WHERE {
+  ?m a oa:ConceptMapping ; oa:nameKind ?kind ; oa:sourceName ?name ; oa:mappedTo ?target ;
+     oa:mappingMethod ?method ; oa:mappingScore ?score ; oa:needsReview ?review .
+} ORDER BY DESC(?review) ?kind ?name

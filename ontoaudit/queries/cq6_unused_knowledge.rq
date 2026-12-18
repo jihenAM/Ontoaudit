@@ -1,0 +1,14 @@
+# CQ6. Which expected concepts never show positive sensitivity for their own disease,
+# in any layer?
+PREFIX oa: <https://w3id.org/ontoaudit#>
+PREFIX ex: <https://w3id.org/ontoaudit/data/>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+SELECT ?disease ?family ?concept WHERE {
+  ?disease ?ep ?concept . ?ep oa:featureRole oa:Decisive .
+  ?concept oa:conceptFamily ?family .
+  FILTER EXISTS { ?x oa:targetClass ?disease }
+  FILTER NOT EXISTS { ?e oa:targetClass ?disease ; oa:positivelySensitiveTo/oa:testedConcept ?concept }
+} ORDER BY ?disease

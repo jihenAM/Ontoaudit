@@ -1,0 +1,16 @@
+# CQ8. Provenance: which model, run and ontology produced each assessment?
+PREFIX oa: <https://w3id.org/ontoaudit#>
+PREFIX ex: <https://w3id.org/ontoaudit/data/>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+SELECT DISTINCT ?model ?architecture ?tcavRun ?auditRun ?endedAt ?ontologyLabel ?rule WHERE {
+  ?v a oa:Assessment ; prov:wasGeneratedBy ?run ; oa:about ?e .
+  ?run prov:used ?o ; oa:significanceRule ?rule ; prov:endedAtTime ?endedAt .
+  BIND(?run AS ?auditRun)
+  ?e prov:wasGeneratedBy ?tcavRun .
+  ?o rdfs:label ?ontologyLabel .
+  ?e oa:model ?mm . ?mm rdfs:label ?model .
+  OPTIONAL { ?mm oa:architecture ?architecture }
+}

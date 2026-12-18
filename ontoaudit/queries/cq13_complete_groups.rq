@@ -1,0 +1,18 @@
+# CQ13. Which expectation groups (features the ontology says occur together, e.g.
+# RiceDO abnormalityGroup: SpotOnLeaf + Brown + Oval) does each explanation cover completely?
+# Empty for ontologies with one flat definition per disease (TomatoDCO).
+PREFIX oa: <https://w3id.org/ontoaudit#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?disease ?layer ?group WHERE {
+  ?group a oa:ExpectationGroup ; oa:forDisease ?disease .
+  ?e a oa:ClassExplanation ; oa:targetClass ?disease ; oa:bottleneck ?layer .
+  FILTER NOT EXISTS {
+    ?group ?p ?any . ?p oa:featureRole ?role .
+    FILTER NOT EXISTS {
+      ?group ?p ?f .
+      ?e oa:positivelySensitiveTo/oa:testedConcept ?c .
+      ?c rdfs:subClassOf* ?f .
+    }
+  }
+} ORDER BY ?disease ?layer ?group

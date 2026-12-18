@@ -1,0 +1,19 @@
+# CQ2. Which disease explanations are positively sensitive, in every analysed layer, to a
+# symptom or shape (any decisive feature kind) that the ontology assigns to a different disease?
+PREFIX oa: <https://w3id.org/ontoaudit#>
+PREFIX ex: <https://w3id.org/ontoaudit/data/>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+SELECT ?disease ?concept ?ownerDisease (COUNT(DISTINCT ?layer) AS ?layers) WHERE {
+  { SELECT ?disease (COUNT(DISTINCT ?l) AS ?nLayers) WHERE {
+      ?x oa:targetClass ?disease ; oa:bottleneck ?l } GROUP BY ?disease }
+  ?e oa:targetClass ?disease ; oa:bottleneck ?layer ; oa:positivelySensitiveTo/oa:testedConcept ?concept .
+  ?ownerDisease ?ep ?concept . ?ep oa:featureRole oa:Decisive .
+  FILTER(?ownerDisease != ?disease)
+  FILTER NOT EXISTS { ?disease ?ep2 ?concept . ?ep2 oa:featureRole oa:Decisive }
+}
+GROUP BY ?disease ?concept ?ownerDisease ?nLayers
+HAVING (COUNT(DISTINCT ?layer) = ?nLayers)
+ORDER BY ?disease

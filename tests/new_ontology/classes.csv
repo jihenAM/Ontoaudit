@@ -1,0 +1,3 @@
+kind,name,iri
+class,yellow_rust,http://example.org/wheatdo#YellowRust
+class,septoria,http://example.org/wheatdo#SeptoriaTritici

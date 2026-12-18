@@ -1,0 +1,18 @@
+concept,method,source_class,disjoint
+DryOnLeaf,cut from expert lesion masks,RiceBacterialBlightDisease,true
+SpotOnLeaf,cut from expert lesion masks,RiceBlastFungalDisease;RiceBrownSpotFungalDisease,true
+Discoloration,cut from expert lesion masks,RiceTungroViralDisease,true
+Black,clean leaf patch recoloured in CIELAB,,
+Brown,clean leaf patch recoloured in CIELAB,,
+DarkBrown,clean leaf patch recoloured in CIELAB,,
+Gray,clean leaf patch recoloured in CIELAB,,
+GrayishBrown,clean leaf patch recoloured in CIELAB,,
+GrayishGreen,clean leaf patch recoloured in CIELAB,,
+Green,clean leaf patch recoloured in CIELAB,,
+LightYellow,clean leaf patch recoloured in CIELAB,,
+PaleGreen,clean leaf patch recoloured in CIELAB,,
+Yellow,clean leaf patch recoloured in CIELAB,,
+YellowishBrown,clean leaf patch recoloured in CIELAB,,
+Circular,shape drawn on clean leaf patch,,
+Oval,shape drawn on clean leaf patch,,
+Eye,shape drawn on clean leaf patch,,

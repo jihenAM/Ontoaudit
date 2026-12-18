@@ -1,0 +1,12 @@
+# CQ9. Where is an explanation significantly BELOW random for a concept the ontology
+# expects for that disease (the class score falls in the concept's direction)?
+PREFIX oa: <https://w3id.org/ontoaudit#>
+SELECT ?disease ?layer ?concept ?meanTCAV ?randomMean WHERE {
+  ?e a oa:ClassExplanation ; oa:targetClass ?disease ; oa:bottleneck ?layer ;
+     oa:hasConceptResponse ?r .
+  ?r oa:testedConcept ?concept ; oa:evidenceStatus oa:BelowRandom ;
+     oa:meanTCAV ?meanTCAV .
+  OPTIONAL { ?r oa:randomMean ?rm }
+  BIND(COALESCE(?rm, 0.5) AS ?randomMean)          # 0.5 when no random baseline is given
+  ?disease ?ep ?concept . ?ep oa:featureRole oa:Decisive .
+} ORDER BY ?disease ?layer

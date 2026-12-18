@@ -1,0 +1,9 @@
+# Hand-written binding for the SkinTest fixture: three feature kinds that are not
+# symptom / shape / colour. Pigment is informative (like colour), the others decide the outcome.
+name: SkinTest
+features:
+  hasBorder:    {properties: [hasBorder],    roots: [BorderPattern],        role: decisive}
+  hasStructure: {properties: [hasStructure], roots: [DermoscopicStructure], role: decisive}
+  hasPigment:   {properties: [hasPigment],   roots: [PigmentColour],        role: informative}
+group_properties: [seenAs]
+disease_root: SkinLesion

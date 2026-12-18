@@ -1,0 +1,851 @@
+concept,family,file,source_image,source_class,method,bbox,lesion_fraction
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_000.jpg,Bacterialblight/BACTERIALBLIGHT_112.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.39
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_001.jpg,Bacterialblight/BACTERIALBLIGHT2_208.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.38
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_002.jpg,Bacterialblight/BACTERIALBLIGHT1_211.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.37
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_003.jpg,Bacterialblight/BACTERIALBLIGHT2_043.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.36
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_004.jpg,Bacterialblight/BACTERIALBLIGHT2_153.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.34
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_005.jpg,Bacterialblight/BACTERAILBLIGHT4_194.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.34
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_006.jpg,Bacterialblight/BACTERIALBLIGHT2_244.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.34
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_007.jpg,Bacterialblight/BACTERAILBLIGHT5_153.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.34
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_008.jpg,Bacterialblight/BACTERAILBLIGHT5_098.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.34
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_009.jpg,Bacterialblight/BACTERIALBLIGHT_114.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.33
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_010.jpg,Bacterialblight/BACTERAILBLIGHT4_244.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.33
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_011.jpg,Bacterialblight/BACTERIALBLIGHT1_210.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.32
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_012.jpg,Bacterialblight/BACTERAILBLIGHT3_108.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.28
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_013.jpg,Bacterialblight/BACTERIALBLIGHT1_108.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.25
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_014.jpg,Bacterialblight/BACTERIALBLIGHT1_206.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.24
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_015.jpg,Bacterialblight/BACTERIALBLIGHT_206.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.24
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_016.jpg,Bacterialblight/BACTERIALBLIGHT2_230.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.24
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_017.jpg,Bacterialblight/BACTERIALBLIGHT1_230.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.24
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_018.jpg,Bacterialblight/BACTERIALBLIGHT2_144.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.22
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_019.jpg,Bacterialblight/BACTERAILBLIGHT3_145.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.22
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_020.jpg,Bacterialblight/BACTERAILBLIGHT5_144.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.21
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_021.jpg,Bacterialblight/BACTERAILBLIGHT3_242.JPG,BacterialBlight,lesion crop with leaf context,"0,57,243,243",0.2
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_022.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.18
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_023.jpg,Bacterialblight/BACTERAILBLIGHT5_109.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.18
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_024.jpg,Bacterialblight/BACTERIALBLIGHT_232.JPG,BacterialBlight,lesion crop with leaf context,"0,88,212,212",0.17
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_025.jpg,Bacterialblight/BACTERAILBLIGHT4_034.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.17
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_026.jpg,Bacterialblight/BACTERAILBLIGHT3_107.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.17
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_027.jpg,Bacterialblight/BACTERAILBLIGHT3_068.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.16
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_028.jpg,Bacterialblight/BACTERAILBLIGHT3_072.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.16
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_029.jpg,Bacterialblight/BACTERIALBLIGHT2_232.JPG,BacterialBlight,lesion crop with leaf context,"93,0,207,207",0.16
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_030.jpg,Bacterialblight/BACTERAILBLIGHT3_070.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.15
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_031.jpg,Bacterialblight/BACTERAILBLIGHT3_071.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.15
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_032.jpg,Bacterialblight/BACTERIALBLIGHT2_238.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.15
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_033.jpg,Bacterialblight/BACTERIALBLIGHT2_139.JPG,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.15
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_034.jpg,Bacterialblight/BACTERIALBLIGHT2_164.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.15
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_035.jpg,Bacterialblight/BACTERIALBLIGHT1_261.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.15
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_036.jpg,Bacterialblight/BACTERAILBLIGHT4_159.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.14
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_037.jpg,Bacterialblight/BACTERAILBLIGHT4_218.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.13
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_038.jpg,Bacterialblight/BACTERIALBLIGHT1_063.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.13
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_039.jpg,Bacterialblight/BACTERAILBLIGHT4_255.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.13
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_040.jpg,Bacterialblight/BACTERIALBLIGHT2_048.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.13
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_041.jpg,Bacterialblight/BACTERIALBLIGHT2_124.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.12
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_042.jpg,Bacterialblight/BACTERIALBLIGHT1_186.jpg,BacterialBlight,lesion crop with leaf context,"97,20,203,203",0.12
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_043.jpg,Bacterialblight/BACTERIALBLIGHT_220.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.12
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_044.jpg,Bacterialblight/BACTERIALBLIGHT_063.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.12
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_045.jpg,Bacterialblight/BACTERAILBLIGHT5_086.jpg,BacterialBlight,lesion crop with leaf context,"18,93,207,207",0.12
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_046.jpg,Bacterialblight/BACTERAILBLIGHT3_117.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.11
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_047.jpg,Bacterialblight/BACTERAILBLIGHT4_039.jpg,BacterialBlight,lesion crop with leaf context,"0,0,300,300",0.11
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_048.jpg,Bacterialblight/BACTERIALBLIGHT1_091.jpg,BacterialBlight,lesion crop with leaf context,"0,0,217,217",0.11
+DryOnLeaf,symptom,DryOnLeaf_BacterialBlight_049.jpg,Bacterialblight/BACTERIALBLIGHT2_077.jpg,BacterialBlight,lesion crop with leaf context,"0,88,212,212",0.11
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_000.jpg,Blast/BLAST7_102.jpg,Blast,lesion crop with leaf context,"35,204,96,96",0.35
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_001.jpg,Blast/BLAST9_135.JPG,Blast,lesion crop with leaf context,"87,0,109,109",0.29
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_002.jpg,Blast/BLAST9_144.JPG,Blast,lesion crop with leaf context,"0,173,115,115",0.27
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_003.jpg,Blast/BLAST1_144.JPG,Blast,lesion crop with leaf context,"0,12,115,115",0.26
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_004.jpg,Blast/BLAST8_160.jpg,Blast,lesion crop with leaf context,"15,81,111,111",0.24
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_005.jpg,Blast/BLAST9_001.jpg,Blast,lesion crop with leaf context,"27,93,97,97",0.24
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_006.jpg,Blast/BLAST9_012.jpg,Blast,lesion crop with leaf context,"188,147,96,96",0.23
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_007.jpg,Blast/BLAST5_102.jpg,Blast,lesion crop with leaf context,"136,12,126,126",0.23
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_008.jpg,Blast/BLAST5_135.JPG,Blast,lesion crop with leaf context,"91,198,102,102",0.22
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_009.jpg,Blast/BLAST3_092.jpg,Blast,lesion crop with leaf context,"147,14,100,100",0.22
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_010.jpg,Blast/BLAST8_122.jpg,Blast,lesion crop with leaf context,"19,0,250,250",0.22
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_011.jpg,Blast/BLAST8_042.jpg,Blast,lesion crop with leaf context,"30,54,246,246",0.22
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_012.jpg,Blast/BLAST1_034.jpg,Blast,lesion crop with leaf context,"84,15,127,127",0.21
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_013.jpg,Blast/BLAST9_003.jpg,Blast,lesion crop with leaf context,"204,101,96,96",0.2
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_014.jpg,Blast/BLAST1_041.JPG,Blast,lesion crop with leaf context,"179,23,118,118",0.2
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_015.jpg,Blast/BLAST9_118.jpg,Blast,lesion crop with leaf context,"147,62,153,153",0.2
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_016.jpg,Blast/BLAST2_073.jpg,Blast,lesion crop with leaf context,"133,0,96,96",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_017.jpg,Blast/BLAST2_086.jpg,Blast,lesion crop with leaf context,"8,53,108,108",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_018.jpg,Blast/BLAST7_066.JPG,Blast,lesion crop with leaf context,"156,81,96,96",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_019.jpg,Blast/BLAST5_071.JPG,Blast,lesion crop with leaf context,"174,174,126,126",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_020.jpg,Blast/BLAST5_003.jpg,Blast,lesion crop with leaf context,"204,101,96,96",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_021.jpg,Blast/BLAST7_086.jpg,Blast,lesion crop with leaf context,"0,18,96,96",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_022.jpg,Blast/BLAST7_152.jpg,Blast,lesion crop with leaf context,"204,86,96,96",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_023.jpg,Blast/BLAST1_118.jpg,Blast,lesion crop with leaf context,"129,72,171,171",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_Blast_024.jpg,Blast/BLAST6_119.JPG,Blast,lesion crop with leaf context,"46,18,96,96",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_025.jpg,Brownspot/BROWNSPOT5_139.jpg,BrownSpot,lesion crop with leaf context,"42,156,115,115",0.28
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_026.jpg,Brownspot/BROWNSPOT7_040.jpg,BrownSpot,lesion crop with leaf context,"55,96,113,113",0.27
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_027.jpg,Brownspot/BROWNSPOT7_189.jpg,BrownSpot,lesion crop with leaf context,"96,204,96,96",0.23
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_028.jpg,Brownspot/BROWNSPOT4_176.jpg,BrownSpot,lesion crop with leaf context,"121,92,149,149",0.23
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_029.jpg,Brownspot/brownspot_rotated_095.jpg,BrownSpot,lesion crop with leaf context,"152,161,96,96",0.22
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_030.jpg,Brownspot/BROWNSPOT5_176.jpg,BrownSpot,lesion crop with leaf context,"69,128,129,129",0.22
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_031.jpg,Brownspot/BROWNSPOT3_132.jpg,BrownSpot,lesion crop with leaf context,"138,98,102,102",0.21
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_032.jpg,Brownspot/BROWNSPOT5_090.jpg,BrownSpot,lesion crop with leaf context,"0,108,97,97",0.21
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_033.jpg,Brownspot/BROWNSPOT2_096.jpg,BrownSpot,lesion crop with leaf context,"68,96,96,96",0.21
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_034.jpg,Brownspot/BROWNSPOT1_098.jpg,BrownSpot,lesion crop with leaf context,"66,69,96,96",0.2
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_035.jpg,Brownspot/BROWNSPOT1_173.jpg,BrownSpot,lesion crop with leaf context,"147,67,153,153",0.2
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_036.jpg,Brownspot/BROWNSPOT2_197.jpg,BrownSpot,lesion crop with leaf context,"135,66,96,96",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_037.jpg,Brownspot/BROWNSPOT4_074.jpg,BrownSpot,lesion crop with leaf context,"0,65,176,176",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_038.jpg,Brownspot/BROWNSPOT5_132.jpg,BrownSpot,lesion crop with leaf context,"105,72,158,158",0.19
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_039.jpg,Brownspot/BROWNSPOT7_071.jpg,BrownSpot,lesion crop with leaf context,"93,59,104,104",0.18
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_040.jpg,Brownspot/BROWNSPOT5_037.jpg,BrownSpot,lesion crop with leaf context,"93,133,122,122",0.18
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_041.jpg,Brownspot/BROWNSPOT1_136.jpg,BrownSpot,lesion crop with leaf context,"60,101,102,102",0.18
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_042.jpg,Brownspot/BROWNSPOT7_170.jpg,BrownSpot,lesion crop with leaf context,"111,144,96,96",0.17
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_043.jpg,Brownspot/BROWNSPOT7_025.jpg,BrownSpot,lesion crop with leaf context,"85,111,97,97",0.17
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_044.jpg,Brownspot/brownspot_orig_055.jpg,BrownSpot,lesion crop with leaf context,"18,138,96,96",0.17
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_045.jpg,Brownspot/BROWNSPOT2_075.jpg,BrownSpot,lesion crop with leaf context,"89,50,100,100",0.17
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_046.jpg,Brownspot/BROWNSPOT7_058.jpg,BrownSpot,lesion crop with leaf context,"0,150,100,100",0.16
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_047.jpg,Brownspot/BROWNSPOT5_174.jpg,BrownSpot,lesion crop with leaf context,"88,50,96,96",0.16
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_048.jpg,Brownspot/BROWNSPOT6_025.jpg,BrownSpot,lesion crop with leaf context,"117,91,100,100",0.16
+SpotOnLeaf,symptom,SpotOnLeaf_BrownSpot_049.jpg,Brownspot/BROWNSPOT4_055.jpg,BrownSpot,lesion crop with leaf context,"186,58,96,96",0.16
+Discoloration,symptom,Discoloration_Tungro_000.jpg,Tungro/TUNGRO4_036.jpg,Tungro,lesion crop with leaf context,"0,22,231,231",0.17
+Discoloration,symptom,Discoloration_Tungro_001.jpg,Tungro/TUNGRO4_038.jpg,Tungro,lesion crop with leaf context,"0,75,223,223",0.17
+Discoloration,symptom,Discoloration_Tungro_002.jpg,Tungro/TUNGRO4_039.jpg,Tungro,lesion crop with leaf context,"0,74,227,227",0.17
+Discoloration,symptom,Discoloration_Tungro_003.jpg,Tungro/TUNGRO3_036.jpg,Tungro,lesion crop with leaf context,"15,0,231,231",0.17
+Discoloration,symptom,Discoloration_Tungro_004.jpg,Tungro/TUNGRO5_158.jpg,Tungro,lesion crop with leaf context,"0,0,223,223",0.17
+Discoloration,symptom,Discoloration_Tungro_005.jpg,Tungro/TUNGRO4_240.JPG,Tungro,lesion crop with leaf context,"6,0,254,254",0.17
+Discoloration,symptom,Discoloration_Tungro_006.jpg,Tungro/TUNGRO5_55.jpg,Tungro,lesion crop with leaf context,"0,80,240,240",0.17
+Discoloration,symptom,Discoloration_Tungro_007.jpg,Tungro/TUNGRO5_107.jpg,Tungro,lesion crop with leaf context,"0,0,227,227",0.16
+Discoloration,symptom,Discoloration_Tungro_008.jpg,Tungro/TUNGRO3_240.JPG,Tungro,lesion crop with leaf context,"0,107,254,254",0.16
+Discoloration,symptom,Discoloration_Tungro_009.jpg,Tungro/TUNGRO2_165.JPG,Tungro,lesion crop with leaf context,"0,53,268,268",0.15
+Discoloration,symptom,Discoloration_Tungro_010.jpg,Tungro/TUNGRO3_030.jpg,Tungro,lesion crop with leaf context,"0,0,240,240",0.14
+Discoloration,symptom,Discoloration_Tungro_011.jpg,Tungro/TUNGRO3_029.jpg,Tungro,lesion crop with leaf context,"0,0,238,238",0.14
+Discoloration,symptom,Discoloration_Tungro_012.jpg,Tungro/TUNGRO4_245.JPG,Tungro,lesion crop with leaf context,"0,76,330,330",0.14
+Discoloration,symptom,Discoloration_Tungro_013.jpg,Tungro/TUNGRO3_028.jpg,Tungro,lesion crop with leaf context,"0,0,239,239",0.14
+Discoloration,symptom,Discoloration_Tungro_014.jpg,Tungro/TUNGRO4_244.JPG,Tungro,lesion crop with leaf context,"0,79,329,329",0.14
+Discoloration,symptom,Discoloration_Tungro_015.jpg,Tungro/TUNGRO4_165.JPG,Tungro,lesion crop with leaf context,"0,84,268,268",0.14
+Discoloration,symptom,Discoloration_Tungro_016.jpg,Tungro/TUNGRO5_5.jpg,Tungro,lesion crop with leaf context,"47,0,232,232",0.14
+Discoloration,symptom,Discoloration_Tungro_017.jpg,Tungro/TUNGRO4_160.JPG,Tungro,lesion crop with leaf context,"0,0,297,297",0.14
+Discoloration,symptom,Discoloration_Tungro_018.jpg,Tungro/TUNGRO4_159.JPG,Tungro,lesion crop with leaf context,"0,0,297,297",0.14
+Discoloration,symptom,Discoloration_Tungro_019.jpg,Tungro/TUNGRO4_152.JPG,Tungro,lesion crop with leaf context,"0,0,294,294",0.13
+Discoloration,symptom,Discoloration_Tungro_020.jpg,Tungro/TUNGRO2_033.jpg,Tungro,lesion crop with leaf context,"0,32,232,232",0.13
+Discoloration,symptom,Discoloration_Tungro_021.jpg,Tungro/TUNGRO2_032.jpg,Tungro,lesion crop with leaf context,"0,39,232,232",0.13
+Discoloration,symptom,Discoloration_Tungro_022.jpg,Tungro/TUNGRO5_7.jpg,Tungro,lesion crop with leaf context,"72,0,244,244",0.13
+Discoloration,symptom,Discoloration_Tungro_023.jpg,Tungro/TUNGRO3_033.jpg,Tungro,lesion crop with leaf context,"27,0,232,232",0.13
+Discoloration,symptom,Discoloration_Tungro_024.jpg,Tungro/TUNGRO5_32.JPG,Tungro,lesion crop with leaf context,"0,0,283,283",0.12
+Discoloration,symptom,Discoloration_Tungro_025.jpg,Tungro/TUNGRO5_10.jpg,Tungro,lesion crop with leaf context,"79,0,207,207",0.12
+Discoloration,symptom,Discoloration_Tungro_026.jpg,Tungro/TUNGRO3_010.jpg,Tungro,lesion crop with leaf context,"113,185,104,104",0.12
+Discoloration,symptom,Discoloration_Tungro_027.jpg,Tungro/TUNGRO1_010.jpg,Tungro,lesion crop with leaf context,"0,192,97,97",0.12
+Discoloration,symptom,Discoloration_Tungro_028.jpg,Tungro/TUNGRO5_31.JPG,Tungro,lesion crop with leaf context,"0,0,283,283",0.12
+Discoloration,symptom,Discoloration_Tungro_029.jpg,Tungro/TUNGRO4_025.jpg,Tungro,lesion crop with leaf context,"0,34,227,227",0.12
+Discoloration,symptom,Discoloration_Tungro_030.jpg,Tungro/TUNGRO4_055.jpg,Tungro,lesion crop with leaf context,"0,88,198,198",0.12
+Discoloration,symptom,Discoloration_Tungro_031.jpg,Tungro/TUNGRO4_023.jpg,Tungro,lesion crop with leaf context,"0,24,232,232",0.12
+Discoloration,symptom,Discoloration_Tungro_032.jpg,Tungro/TUNGRO4_024.jpg,Tungro,lesion crop with leaf context,"0,25,227,227",0.12
+Discoloration,symptom,Discoloration_Tungro_033.jpg,Tungro/TUNGRO5_60.jpg,Tungro,lesion crop with leaf context,"0,75,223,223",0.12
+Discoloration,symptom,Discoloration_Tungro_034.jpg,Tungro/TUNGRO3_152.JPG,Tungro,lesion crop with leaf context,"142,0,294,294",0.12
+Discoloration,symptom,Discoloration_Tungro_035.jpg,Tungro/TUNGRO5_8.jpg,Tungro,lesion crop with leaf context,"18,0,216,216",0.11
+Discoloration,symptom,Discoloration_Tungro_036.jpg,Tungro/TUNGRO5_59.jpg,Tungro,lesion crop with leaf context,"0,74,221,221",0.11
+Discoloration,symptom,Discoloration_Tungro_037.jpg,Tungro/TUNGRO5_11.jpg,Tungro,lesion crop with leaf context,"0,116,96,96",0.11
+Discoloration,symptom,Discoloration_Tungro_038.jpg,Tungro/TUNGRO3_025.jpg,Tungro,lesion crop with leaf context,"40,0,227,227",0.11
+Discoloration,symptom,Discoloration_Tungro_039.jpg,Tungro/TUNGRO4_052.jpg,Tungro,lesion crop with leaf context,"0,74,221,221",0.11
+Discoloration,symptom,Discoloration_Tungro_040.jpg,Tungro/TUNGRO2_045.jpg,Tungro,lesion crop with leaf context,"0,55,215,215",0.1
+Discoloration,symptom,Discoloration_Tungro_041.jpg,Tungro/TUNGRO4_056.jpg,Tungro,lesion crop with leaf context,"0,78,219,219",0.1
+Discoloration,symptom,Discoloration_Tungro_042.jpg,Tungro/TUNGRO5_13.jpg,Tungro,lesion crop with leaf context,"74,0,220,220",0.1
+Discoloration,symptom,Discoloration_Tungro_043.jpg,Tungro/TUNGRO2_065.jpg,Tungro,lesion crop with leaf context,"0,188,96,96",0.1
+Discoloration,symptom,Discoloration_Tungro_044.jpg,Tungro/TUNGRO4_045.jpg,Tungro,lesion crop with leaf context,"0,23,215,215",0.1
+Discoloration,symptom,Discoloration_Tungro_045.jpg,Tungro/TUNGRO5_116.jpg,Tungro,lesion crop with leaf context,"77,0,232,232",0.1
+Discoloration,symptom,Discoloration_Tungro_046.jpg,Tungro/TUNGRO4_043.jpg,Tungro,lesion crop with leaf context,"0,71,244,244",0.1
+Discoloration,symptom,Discoloration_Tungro_047.jpg,Tungro/TUNGRO3_024.jpg,Tungro,lesion crop with leaf context,"54,0,227,227",0.1
+Discoloration,symptom,Discoloration_Tungro_048.jpg,Tungro/TUNGRO4_046.jpg,Tungro,lesion crop with leaf context,"0,27,215,215",0.1
+Discoloration,symptom,Discoloration_Tungro_049.jpg,Tungro/TUNGRO5_166.jpg,Tungro,lesion crop with leaf context,"0,78,235,235",0.1
+Black,color,Black_000.jpg,Blast/BLAST6_001.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","189,86,48,48",0.0
+Black,color,Black_001.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","238,241,59,59",0.0
+Black,color,Black_002.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","175,132,64,64",0.0
+Black,color,Black_003.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","125,181,76,76",0.0
+Black,color,Black_004.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","71,226,58,58",0.0
+Black,color,Black_005.jpg,Blast/BLAST1_091.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","147,209,50,50",0.0
+Black,color,Black_006.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","152,194,48,48",0.0
+Black,color,Black_007.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","63,80,65,65",0.0
+Black,color,Black_008.jpg,Brownspot/BROWNSPOT5_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","77,45,48,48",0.0
+Black,color,Black_009.jpg,Blast/BLAST5_081.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","148,171,50,50",0.0
+Black,color,Black_010.jpg,Blast/BLAST9_091.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","105,40,93,93",0.0
+Black,color,Black_011.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","27,226,61,61",0.0
+Black,color,Black_012.jpg,Brownspot/BROWNSPOT5_141.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","152,31,94,94",0.0
+Black,color,Black_013.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","232,206,62,62",0.0
+Black,color,Black_014.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","194,5,56,56",0.0
+Black,color,Black_015.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","75,157,58,58",0.0
+Black,color,Black_016.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","196,12,55,55",0.0
+Black,color,Black_017.jpg,Brownspot/BROWNSPOT7_178.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","230,22,55,55",0.0
+Black,color,Black_018.jpg,Brownspot/BROWNSPOT3_047.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","143,224,65,65",0.0
+Black,color,Black_019.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","2,5,50,50",0.0
+Black,color,Black_020.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","167,183,53,53",0.0
+Black,color,Black_021.jpg,Bacterialblight/BACTERAILBLIGHT3_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","37,31,49,49",0.0
+Black,color,Black_022.jpg,Brownspot/BROWNSPOT2_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","221,172,65,65",0.0
+Black,color,Black_023.jpg,Blast/BLAST7_003.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","125,48,80,80",0.0
+Black,color,Black_024.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","6,2,54,54",0.0
+Black,color,Black_025.jpg,Brownspot/BROWNSPOT3_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","68,230,55,55",0.0
+Black,color,Black_026.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","107,143,50,50",0.0
+Black,color,Black_027.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","91,243,56,56",0.0
+Black,color,Black_028.jpg,Blast/BLAST7_051.JPG,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","47,150,54,54",0.0
+Black,color,Black_029.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","206,227,53,53",0.0
+Black,color,Black_030.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","53,162,114,114",0.0
+Black,color,Black_031.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","226,132,52,52",0.0
+Black,color,Black_032.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","137,79,49,49",0.0
+Black,color,Black_033.jpg,Brownspot/BROWNSPOT5_161.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","184,144,56,56",0.0
+Black,color,Black_034.jpg,Brownspot/brownspot_orig_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","105,106,49,49",0.0
+Black,color,Black_035.jpg,Bacterialblight/BACTERAILBLIGHT4_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","236,66,63,63",0.0
+Black,color,Black_036.jpg,Blast/BLAST7_091.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","115,84,51,51",0.0
+Black,color,Black_037.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","103,36,66,66",0.0
+Black,color,Black_038.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","195,196,54,54",0.0
+Black,color,Black_039.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","11,212,49,49",0.0
+Black,color,Black_040.jpg,Bacterialblight/BACTERAILBLIGHT4_043.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","245,170,49,49",0.0
+Black,color,Black_041.jpg,Bacterialblight/BACTERAILBLIGHT3_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","15,9,65,65",0.0
+Black,color,Black_042.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","47,60,69,69",0.0
+Black,color,Black_043.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","43,71,52,52",0.0
+Black,color,Black_044.jpg,Brownspot/BROWNSPOT7_053.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","195,199,61,61",0.0
+Black,color,Black_045.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (35, 32, 28)","147,161,49,49",0.0
+Black,color,Black_046.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (35, 32, 28)","92,208,65,65",0.0
+Black,color,Black_047.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","195,207,49,49",0.0
+Black,color,Black_048.jpg,Brownspot/BROWNSPOT7_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","214,68,48,48",0.0
+Black,color,Black_049.jpg,Brownspot/BROWNSPOT6_091.jpg,BrownSpot,"recoloured leaf texture, target sRGB (35, 32, 28)","27,203,51,51",0.0
+DarkBrown,color,DarkBrown_000.jpg,Bacterialblight/BACTERAILBLIGHT3_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","37,31,49,49",0.0
+DarkBrown,color,DarkBrown_001.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","75,157,58,58",0.0
+DarkBrown,color,DarkBrown_002.jpg,Brownspot/BROWNSPOT7_178.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","230,22,55,55",0.0
+DarkBrown,color,DarkBrown_003.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","195,207,49,49",0.0
+DarkBrown,color,DarkBrown_004.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","238,241,59,59",0.0
+DarkBrown,color,DarkBrown_005.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","47,60,69,69",0.0
+DarkBrown,color,DarkBrown_006.jpg,Brownspot/BROWNSPOT3_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","48,151,56,56",0.0
+DarkBrown,color,DarkBrown_007.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","206,227,53,53",0.0
+DarkBrown,color,DarkBrown_008.jpg,Brownspot/brownspot_orig_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","105,106,49,49",0.0
+DarkBrown,color,DarkBrown_009.jpg,Brownspot/BROWNSPOT3_047.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","143,224,65,65",0.0
+DarkBrown,color,DarkBrown_010.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","103,36,66,66",0.0
+DarkBrown,color,DarkBrown_011.jpg,Brownspot/BROWNSPOT7_053.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","195,199,61,61",0.0
+DarkBrown,color,DarkBrown_012.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","196,12,55,55",0.0
+DarkBrown,color,DarkBrown_013.jpg,Blast/BLAST5_081.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","148,171,50,50",0.0
+DarkBrown,color,DarkBrown_014.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","43,71,52,52",0.0
+DarkBrown,color,DarkBrown_015.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","107,143,50,50",0.0
+DarkBrown,color,DarkBrown_016.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","2,5,50,50",0.0
+DarkBrown,color,DarkBrown_017.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","63,80,65,65",0.0
+DarkBrown,color,DarkBrown_018.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","71,226,58,58",0.0
+DarkBrown,color,DarkBrown_019.jpg,Brownspot/BROWNSPOT2_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","221,172,65,65",0.0
+DarkBrown,color,DarkBrown_020.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","91,243,56,56",0.0
+DarkBrown,color,DarkBrown_021.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","167,183,53,53",0.0
+DarkBrown,color,DarkBrown_022.jpg,Brownspot/BROWNSPOT4_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","41,153,52,52",0.0
+DarkBrown,color,DarkBrown_023.jpg,Blast/BLAST7_087.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","106,91,98,98",0.0
+DarkBrown,color,DarkBrown_024.jpg,Blast/BLAST6_001.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","189,86,48,48",0.0
+DarkBrown,color,DarkBrown_025.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","92,208,65,65",0.0
+DarkBrown,color,DarkBrown_026.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","232,206,62,62",0.0
+DarkBrown,color,DarkBrown_027.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","194,5,56,56",0.0
+DarkBrown,color,DarkBrown_028.jpg,Brownspot/BROWNSPOT7_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","214,68,48,48",0.0
+DarkBrown,color,DarkBrown_029.jpg,Bacterialblight/BACTERAILBLIGHT4_043.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","245,170,49,49",0.0
+DarkBrown,color,DarkBrown_030.jpg,Brownspot/BROWNSPOT7_150.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","190,179,57,57",0.0
+DarkBrown,color,DarkBrown_031.jpg,Bacterialblight/BACTERIALBLIGHT_042.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","237,84,48,48",0.0
+DarkBrown,color,DarkBrown_032.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","152,194,48,48",0.0
+DarkBrown,color,DarkBrown_033.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","137,79,49,49",0.0
+DarkBrown,color,DarkBrown_034.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","6,2,54,54",0.0
+DarkBrown,color,DarkBrown_035.jpg,Blast/BLAST7_081.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","197,188,53,53",0.0
+DarkBrown,color,DarkBrown_036.jpg,Bacterialblight/BACTERAILBLIGHT3_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","15,9,65,65",0.0
+DarkBrown,color,DarkBrown_037.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","53,162,114,114",0.0
+DarkBrown,color,DarkBrown_038.jpg,Bacterialblight/BACTERAILBLIGHT4_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","236,66,63,63",0.0
+DarkBrown,color,DarkBrown_039.jpg,Blast/BLAST1_087.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","160,49,81,81",0.0
+DarkBrown,color,DarkBrown_040.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","11,212,49,49",0.0
+DarkBrown,color,DarkBrown_041.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","27,226,61,61",0.0
+DarkBrown,color,DarkBrown_042.jpg,Brownspot/BROWNSPOT5_161.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","184,144,56,56",0.0
+DarkBrown,color,DarkBrown_043.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","195,196,54,54",0.0
+DarkBrown,color,DarkBrown_044.jpg,Blast/BLAST9_091.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","105,40,93,93",0.0
+DarkBrown,color,DarkBrown_045.jpg,Brownspot/BROWNSPOT6_091.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","27,203,51,51",0.0
+DarkBrown,color,DarkBrown_046.jpg,Blast/BLAST7_003.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","125,48,80,80",0.0
+DarkBrown,color,DarkBrown_047.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (95, 60, 35)","226,132,52,52",0.0
+DarkBrown,color,DarkBrown_048.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (95, 60, 35)","175,132,64,64",0.0
+DarkBrown,color,DarkBrown_049.jpg,Brownspot/BROWNSPOT5_141.jpg,BrownSpot,"recoloured leaf texture, target sRGB (95, 60, 35)","152,31,94,94",0.0
+Brown,color,Brown_000.jpg,Bacterialblight/BACTERAILBLIGHT4_043.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","245,170,49,49",0.0
+Brown,color,Brown_001.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","137,79,49,49",0.0
+Brown,color,Brown_002.jpg,Brownspot/BROWNSPOT7_178.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","230,22,55,55",0.0
+Brown,color,Brown_003.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","238,241,59,59",0.0
+Brown,color,Brown_004.jpg,Brownspot/BROWNSPOT4_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","41,153,52,52",0.0
+Brown,color,Brown_005.jpg,Blast/BLAST7_081.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","197,188,53,53",0.0
+Brown,color,Brown_006.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","195,207,49,49",0.0
+Brown,color,Brown_007.jpg,Brownspot/BROWNSPOT3_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","48,151,56,56",0.0
+Brown,color,Brown_008.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","91,243,56,56",0.0
+Brown,color,Brown_009.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","195,196,54,54",0.0
+Brown,color,Brown_010.jpg,Brownspot/BROWNSPOT3_047.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","143,224,65,65",0.0
+Brown,color,Brown_011.jpg,Brownspot/BROWNSPOT6_091.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","27,203,51,51",0.0
+Brown,color,Brown_012.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","92,208,65,65",0.0
+Brown,color,Brown_013.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","63,80,65,65",0.0
+Brown,color,Brown_014.jpg,Brownspot/BROWNSPOT3_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","68,230,55,55",0.0
+Brown,color,Brown_015.jpg,Brownspot/BROWNSPOT7_053.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","195,199,61,61",0.0
+Brown,color,Brown_016.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","194,5,56,56",0.0
+Brown,color,Brown_017.jpg,Bacterialblight/BACTERAILBLIGHT3_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","37,31,49,49",0.0
+Brown,color,Brown_018.jpg,Brownspot/BROWNSPOT7_150.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","190,179,57,57",0.0
+Brown,color,Brown_019.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","103,36,66,66",0.0
+Brown,color,Brown_020.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","107,143,50,50",0.0
+Brown,color,Brown_021.jpg,Bacterialblight/BACTERAILBLIGHT3_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","15,9,65,65",0.0
+Brown,color,Brown_022.jpg,Blast/BLAST7_003.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","125,48,80,80",0.0
+Brown,color,Brown_023.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","147,161,49,49",0.0
+Brown,color,Brown_024.jpg,Brownspot/BROWNSPOT5_141.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","152,31,94,94",0.0
+Brown,color,Brown_025.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","196,12,55,55",0.0
+Brown,color,Brown_026.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","167,183,53,53",0.0
+Brown,color,Brown_027.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","11,212,49,49",0.0
+Brown,color,Brown_028.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","75,157,58,58",0.0
+Brown,color,Brown_029.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","43,71,52,52",0.0
+Brown,color,Brown_030.jpg,Brownspot/BROWNSPOT5_161.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","184,144,56,56",0.0
+Brown,color,Brown_031.jpg,Blast/BLAST7_091.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","115,84,51,51",0.0
+Brown,color,Brown_032.jpg,Blast/BLAST9_091.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","105,40,93,93",0.0
+Brown,color,Brown_033.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","47,60,69,69",0.0
+Brown,color,Brown_034.jpg,Bacterialblight/BACTERIALBLIGHT_042.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","237,84,48,48",0.0
+Brown,color,Brown_035.jpg,Brownspot/BROWNSPOT5_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","77,45,48,48",0.0
+Brown,color,Brown_036.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","152,194,48,48",0.0
+Brown,color,Brown_037.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","71,226,58,58",0.0
+Brown,color,Brown_038.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","175,132,64,64",0.0
+Brown,color,Brown_039.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","27,226,61,61",0.0
+Brown,color,Brown_040.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","125,181,76,76",0.0
+Brown,color,Brown_041.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","232,206,62,62",0.0
+Brown,color,Brown_042.jpg,Brownspot/brownspot_orig_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","105,106,49,49",0.0
+Brown,color,Brown_043.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","2,5,50,50",0.0
+Brown,color,Brown_044.jpg,Brownspot/BROWNSPOT1_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","206,166,54,54",0.0
+Brown,color,Brown_045.jpg,Blast/BLAST7_087.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","106,91,98,98",0.0
+Brown,color,Brown_046.jpg,Blast/BLAST1_091.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","147,209,50,50",0.0
+Brown,color,Brown_047.jpg,Blast/BLAST7_009.jpg,Blast,"recoloured leaf texture, target sRGB (145, 95, 55)","51,30,51,51",0.0
+Brown,color,Brown_048.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (145, 95, 55)","206,227,53,53",0.0
+Brown,color,Brown_049.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (145, 95, 55)","6,2,54,54",0.0
+YellowishBrown,color,YellowishBrown_000.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","195,207,49,49",0.0
+YellowishBrown,color,YellowishBrown_001.jpg,Bacterialblight/BACTERIALBLIGHT_042.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","237,84,48,48",0.0
+YellowishBrown,color,YellowishBrown_002.jpg,Blast/BLAST5_081.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","148,171,50,50",0.0
+YellowishBrown,color,YellowishBrown_003.jpg,Blast/BLAST1_091.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","147,209,50,50",0.0
+YellowishBrown,color,YellowishBrown_004.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","75,157,58,58",0.0
+YellowishBrown,color,YellowishBrown_005.jpg,Brownspot/BROWNSPOT7_150.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","190,179,57,57",0.0
+YellowishBrown,color,YellowishBrown_006.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","43,71,52,52",0.0
+YellowishBrown,color,YellowishBrown_007.jpg,Brownspot/BROWNSPOT7_178.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","230,22,55,55",0.0
+YellowishBrown,color,YellowishBrown_008.jpg,Brownspot/BROWNSPOT2_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","221,172,65,65",0.0
+YellowishBrown,color,YellowishBrown_009.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","152,194,48,48",0.0
+YellowishBrown,color,YellowishBrown_010.jpg,Brownspot/BROWNSPOT3_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","68,230,55,55",0.0
+YellowishBrown,color,YellowishBrown_011.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","206,227,53,53",0.0
+YellowishBrown,color,YellowishBrown_012.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","2,5,50,50",0.0
+YellowishBrown,color,YellowishBrown_013.jpg,Blast/BLAST7_051.JPG,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","47,150,54,54",0.0
+YellowishBrown,color,YellowishBrown_014.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","27,226,61,61",0.0
+YellowishBrown,color,YellowishBrown_015.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","232,206,62,62",0.0
+YellowishBrown,color,YellowishBrown_016.jpg,Bacterialblight/BACTERAILBLIGHT4_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","236,66,63,63",0.0
+YellowishBrown,color,YellowishBrown_017.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","137,79,49,49",0.0
+YellowishBrown,color,YellowishBrown_018.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","47,60,69,69",0.0
+YellowishBrown,color,YellowishBrown_019.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","147,161,49,49",0.0
+YellowishBrown,color,YellowishBrown_020.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","63,80,65,65",0.0
+YellowishBrown,color,YellowishBrown_021.jpg,Brownspot/BROWNSPOT7_053.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","195,199,61,61",0.0
+YellowishBrown,color,YellowishBrown_022.jpg,Bacterialblight/BACTERAILBLIGHT4_043.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","245,170,49,49",0.0
+YellowishBrown,color,YellowishBrown_023.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","226,132,52,52",0.0
+YellowishBrown,color,YellowishBrown_024.jpg,Blast/BLAST7_087.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","106,91,98,98",0.0
+YellowishBrown,color,YellowishBrown_025.jpg,Blast/BLAST7_081.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","197,188,53,53",0.0
+YellowishBrown,color,YellowishBrown_026.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","238,241,59,59",0.0
+YellowishBrown,color,YellowishBrown_027.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","107,143,50,50",0.0
+YellowishBrown,color,YellowishBrown_028.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","167,183,53,53",0.0
+YellowishBrown,color,YellowishBrown_029.jpg,Blast/BLAST7_003.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","125,48,80,80",0.0
+YellowishBrown,color,YellowishBrown_030.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","6,2,54,54",0.0
+YellowishBrown,color,YellowishBrown_031.jpg,Brownspot/BROWNSPOT1_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","206,166,54,54",0.0
+YellowishBrown,color,YellowishBrown_032.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","91,243,56,56",0.0
+YellowishBrown,color,YellowishBrown_033.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","53,162,114,114",0.0
+YellowishBrown,color,YellowishBrown_034.jpg,Blast/BLAST1_087.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","160,49,81,81",0.0
+YellowishBrown,color,YellowishBrown_035.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","103,36,66,66",0.0
+YellowishBrown,color,YellowishBrown_036.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","125,181,76,76",0.0
+YellowishBrown,color,YellowishBrown_037.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","92,208,65,65",0.0
+YellowishBrown,color,YellowishBrown_038.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","194,5,56,56",0.0
+YellowishBrown,color,YellowishBrown_039.jpg,Brownspot/BROWNSPOT6_091.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","27,203,51,51",0.0
+YellowishBrown,color,YellowishBrown_040.jpg,Blast/BLAST7_009.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","51,30,51,51",0.0
+YellowishBrown,color,YellowishBrown_041.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","11,212,49,49",0.0
+YellowishBrown,color,YellowishBrown_042.jpg,Brownspot/BROWNSPOT3_047.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","143,224,65,65",0.0
+YellowishBrown,color,YellowishBrown_043.jpg,Brownspot/BROWNSPOT5_161.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","184,144,56,56",0.0
+YellowishBrown,color,YellowishBrown_044.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","195,196,54,54",0.0
+YellowishBrown,color,YellowishBrown_045.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","71,226,58,58",0.0
+YellowishBrown,color,YellowishBrown_046.jpg,Blast/BLAST9_091.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","105,40,93,93",0.0
+YellowishBrown,color,YellowishBrown_047.jpg,Blast/BLAST7_091.jpg,Blast,"recoloured leaf texture, target sRGB (180, 140, 65)","115,84,51,51",0.0
+YellowishBrown,color,YellowishBrown_048.jpg,Brownspot/BROWNSPOT4_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (180, 140, 65)","41,153,52,52",0.0
+YellowishBrown,color,YellowishBrown_049.jpg,Bacterialblight/BACTERAILBLIGHT3_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (180, 140, 65)","15,9,65,65",0.0
+GrayishBrown,color,GrayishBrown_000.jpg,Brownspot/BROWNSPOT3_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","48,151,56,56",0.0
+GrayishBrown,color,GrayishBrown_001.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","91,243,56,56",0.0
+GrayishBrown,color,GrayishBrown_002.jpg,Blast/BLAST5_081.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","148,171,50,50",0.0
+GrayishBrown,color,GrayishBrown_003.jpg,Blast/BLAST1_087.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","160,49,81,81",0.0
+GrayishBrown,color,GrayishBrown_004.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","2,5,50,50",0.0
+GrayishBrown,color,GrayishBrown_005.jpg,Brownspot/BROWNSPOT3_047.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","143,224,65,65",0.0
+GrayishBrown,color,GrayishBrown_006.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","71,226,58,58",0.0
+GrayishBrown,color,GrayishBrown_007.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","147,161,49,49",0.0
+GrayishBrown,color,GrayishBrown_008.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","152,194,48,48",0.0
+GrayishBrown,color,GrayishBrown_009.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","43,71,52,52",0.0
+GrayishBrown,color,GrayishBrown_010.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","238,241,59,59",0.0
+GrayishBrown,color,GrayishBrown_011.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","196,12,55,55",0.0
+GrayishBrown,color,GrayishBrown_012.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","167,183,53,53",0.0
+GrayishBrown,color,GrayishBrown_013.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","137,79,49,49",0.0
+GrayishBrown,color,GrayishBrown_014.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","53,162,114,114",0.0
+GrayishBrown,color,GrayishBrown_015.jpg,Blast/BLAST7_003.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","125,48,80,80",0.0
+GrayishBrown,color,GrayishBrown_016.jpg,Blast/BLAST7_081.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","197,188,53,53",0.0
+GrayishBrown,color,GrayishBrown_017.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","232,206,62,62",0.0
+GrayishBrown,color,GrayishBrown_018.jpg,Brownspot/BROWNSPOT5_161.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","184,144,56,56",0.0
+GrayishBrown,color,GrayishBrown_019.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","195,196,54,54",0.0
+GrayishBrown,color,GrayishBrown_020.jpg,Blast/BLAST7_009.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","51,30,51,51",0.0
+GrayishBrown,color,GrayishBrown_021.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","125,181,76,76",0.0
+GrayishBrown,color,GrayishBrown_022.jpg,Blast/BLAST9_091.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","105,40,93,93",0.0
+GrayishBrown,color,GrayishBrown_023.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","75,157,58,58",0.0
+GrayishBrown,color,GrayishBrown_024.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","92,208,65,65",0.0
+GrayishBrown,color,GrayishBrown_025.jpg,Brownspot/BROWNSPOT3_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","68,230,55,55",0.0
+GrayishBrown,color,GrayishBrown_026.jpg,Brownspot/BROWNSPOT7_150.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","190,179,57,57",0.0
+GrayishBrown,color,GrayishBrown_027.jpg,Blast/BLAST7_051.JPG,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","47,150,54,54",0.0
+GrayishBrown,color,GrayishBrown_028.jpg,Bacterialblight/BACTERAILBLIGHT4_043.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","245,170,49,49",0.0
+GrayishBrown,color,GrayishBrown_029.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","226,132,52,52",0.0
+GrayishBrown,color,GrayishBrown_030.jpg,Brownspot/brownspot_orig_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","105,106,49,49",0.0
+GrayishBrown,color,GrayishBrown_031.jpg,Brownspot/BROWNSPOT6_091.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","27,203,51,51",0.0
+GrayishBrown,color,GrayishBrown_032.jpg,Bacterialblight/BACTERAILBLIGHT4_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","236,66,63,63",0.0
+GrayishBrown,color,GrayishBrown_033.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","6,2,54,54",0.0
+GrayishBrown,color,GrayishBrown_034.jpg,Brownspot/BROWNSPOT7_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","214,68,48,48",0.0
+GrayishBrown,color,GrayishBrown_035.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","194,5,56,56",0.0
+GrayishBrown,color,GrayishBrown_036.jpg,Blast/BLAST7_091.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","115,84,51,51",0.0
+GrayishBrown,color,GrayishBrown_037.jpg,Brownspot/BROWNSPOT5_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","77,45,48,48",0.0
+GrayishBrown,color,GrayishBrown_038.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","11,212,49,49",0.0
+GrayishBrown,color,GrayishBrown_039.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","47,60,69,69",0.0
+GrayishBrown,color,GrayishBrown_040.jpg,Bacterialblight/BACTERAILBLIGHT3_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","15,9,65,65",0.0
+GrayishBrown,color,GrayishBrown_041.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","175,132,64,64",0.0
+GrayishBrown,color,GrayishBrown_042.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","27,226,61,61",0.0
+GrayishBrown,color,GrayishBrown_043.jpg,Bacterialblight/BACTERIALBLIGHT_042.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","237,84,48,48",0.0
+GrayishBrown,color,GrayishBrown_044.jpg,Bacterialblight/BACTERAILBLIGHT3_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","37,31,49,49",0.0
+GrayishBrown,color,GrayishBrown_045.jpg,Brownspot/BROWNSPOT2_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","221,172,65,65",0.0
+GrayishBrown,color,GrayishBrown_046.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","206,227,53,53",0.0
+GrayishBrown,color,GrayishBrown_047.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (125, 105, 85)","63,80,65,65",0.0
+GrayishBrown,color,GrayishBrown_048.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (125, 105, 85)","103,36,66,66",0.0
+GrayishBrown,color,GrayishBrown_049.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (125, 105, 85)","195,207,49,49",0.0
+Gray,color,Gray_000.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","63,80,65,65",0.0
+Gray,color,Gray_001.jpg,Blast/BLAST7_087.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","106,91,98,98",0.0
+Gray,color,Gray_002.jpg,Bacterialblight/BACTERIALBLIGHT_042.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","237,84,48,48",0.0
+Gray,color,Gray_003.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","195,196,54,54",0.0
+Gray,color,Gray_004.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","152,194,48,48",0.0
+Gray,color,Gray_005.jpg,Brownspot/BROWNSPOT7_178.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","230,22,55,55",0.0
+Gray,color,Gray_006.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","137,79,49,49",0.0
+Gray,color,Gray_007.jpg,Brownspot/BROWNSPOT5_161.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","184,144,56,56",0.0
+Gray,color,Gray_008.jpg,Brownspot/BROWNSPOT7_053.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","195,199,61,61",0.0
+Gray,color,Gray_009.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","125,181,76,76",0.0
+Gray,color,Gray_010.jpg,Brownspot/BROWNSPOT6_091.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","27,203,51,51",0.0
+Gray,color,Gray_011.jpg,Blast/BLAST9_091.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","105,40,93,93",0.0
+Gray,color,Gray_012.jpg,Blast/BLAST6_001.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","189,86,48,48",0.0
+Gray,color,Gray_013.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","167,183,53,53",0.0
+Gray,color,Gray_014.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","238,241,59,59",0.0
+Gray,color,Gray_015.jpg,Bacterialblight/BACTERAILBLIGHT4_043.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","245,170,49,49",0.0
+Gray,color,Gray_016.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","226,132,52,52",0.0
+Gray,color,Gray_017.jpg,Bacterialblight/BACTERAILBLIGHT3_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","37,31,49,49",0.0
+Gray,color,Gray_018.jpg,Brownspot/BROWNSPOT2_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","221,172,65,65",0.0
+Gray,color,Gray_019.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","232,206,62,62",0.0
+Gray,color,Gray_020.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","147,161,49,49",0.0
+Gray,color,Gray_021.jpg,Blast/BLAST7_009.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","51,30,51,51",0.0
+Gray,color,Gray_022.jpg,Blast/BLAST5_081.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","148,171,50,50",0.0
+Gray,color,Gray_023.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","92,208,65,65",0.0
+Gray,color,Gray_024.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","75,157,58,58",0.0
+Gray,color,Gray_025.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","53,162,114,114",0.0
+Gray,color,Gray_026.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","27,226,61,61",0.0
+Gray,color,Gray_027.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","43,71,52,52",0.0
+Gray,color,Gray_028.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","107,143,50,50",0.0
+Gray,color,Gray_029.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","2,5,50,50",0.0
+Gray,color,Gray_030.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","6,2,54,54",0.0
+Gray,color,Gray_031.jpg,Brownspot/BROWNSPOT3_047.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","143,224,65,65",0.0
+Gray,color,Gray_032.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","71,226,58,58",0.0
+Gray,color,Gray_033.jpg,Blast/BLAST1_091.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","147,209,50,50",0.0
+Gray,color,Gray_034.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","103,36,66,66",0.0
+Gray,color,Gray_035.jpg,Brownspot/BROWNSPOT5_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","77,45,48,48",0.0
+Gray,color,Gray_036.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","175,132,64,64",0.0
+Gray,color,Gray_037.jpg,Blast/BLAST1_087.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","160,49,81,81",0.0
+Gray,color,Gray_038.jpg,Brownspot/BROWNSPOT7_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","214,68,48,48",0.0
+Gray,color,Gray_039.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","91,243,56,56",0.0
+Gray,color,Gray_040.jpg,Brownspot/BROWNSPOT7_150.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","190,179,57,57",0.0
+Gray,color,Gray_041.jpg,Brownspot/BROWNSPOT3_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","48,151,56,56",0.0
+Gray,color,Gray_042.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","196,12,55,55",0.0
+Gray,color,Gray_043.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (135, 135, 128)","47,60,69,69",0.0
+Gray,color,Gray_044.jpg,Brownspot/brownspot_orig_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","105,106,49,49",0.0
+Gray,color,Gray_045.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","11,212,49,49",0.0
+Gray,color,Gray_046.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","195,207,49,49",0.0
+Gray,color,Gray_047.jpg,Bacterialblight/BACTERAILBLIGHT4_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (135, 135, 128)","236,66,63,63",0.0
+Gray,color,Gray_048.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","194,5,56,56",0.0
+Gray,color,Gray_049.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (135, 135, 128)","206,227,53,53",0.0
+Yellow,color,Yellow_000.jpg,Blast/BLAST7_087.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","106,91,98,98",0.0
+Yellow,color,Yellow_001.jpg,Blast/BLAST7_091.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","115,84,51,51",0.0
+Yellow,color,Yellow_002.jpg,Bacterialblight/BACTERAILBLIGHT4_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","236,66,63,63",0.0
+Yellow,color,Yellow_003.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","27,226,61,61",0.0
+Yellow,color,Yellow_004.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","53,162,114,114",0.0
+Yellow,color,Yellow_005.jpg,Brownspot/BROWNSPOT2_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","221,172,65,65",0.0
+Yellow,color,Yellow_006.jpg,Blast/BLAST1_091.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","147,209,50,50",0.0
+Yellow,color,Yellow_007.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","91,243,56,56",0.0
+Yellow,color,Yellow_008.jpg,Brownspot/BROWNSPOT5_141.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","152,31,94,94",0.0
+Yellow,color,Yellow_009.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","103,36,66,66",0.0
+Yellow,color,Yellow_010.jpg,Blast/BLAST7_081.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","197,188,53,53",0.0
+Yellow,color,Yellow_011.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","195,196,54,54",0.0
+Yellow,color,Yellow_012.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","2,5,50,50",0.0
+Yellow,color,Yellow_013.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","47,60,69,69",0.0
+Yellow,color,Yellow_014.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","147,161,49,49",0.0
+Yellow,color,Yellow_015.jpg,Bacterialblight/BACTERAILBLIGHT3_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","37,31,49,49",0.0
+Yellow,color,Yellow_016.jpg,Brownspot/BROWNSPOT7_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","214,68,48,48",0.0
+Yellow,color,Yellow_017.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","92,208,65,65",0.0
+Yellow,color,Yellow_018.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","152,194,48,48",0.0
+Yellow,color,Yellow_019.jpg,Blast/BLAST6_001.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","189,86,48,48",0.0
+Yellow,color,Yellow_020.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","75,157,58,58",0.0
+Yellow,color,Yellow_021.jpg,Blast/BLAST7_051.JPG,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","47,150,54,54",0.0
+Yellow,color,Yellow_022.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","125,181,76,76",0.0
+Yellow,color,Yellow_023.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","63,80,65,65",0.0
+Yellow,color,Yellow_024.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","175,132,64,64",0.0
+Yellow,color,Yellow_025.jpg,Brownspot/BROWNSPOT5_161.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","184,144,56,56",0.0
+Yellow,color,Yellow_026.jpg,Blast/BLAST7_003.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","125,48,80,80",0.0
+Yellow,color,Yellow_027.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","226,132,52,52",0.0
+Yellow,color,Yellow_028.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","206,227,53,53",0.0
+Yellow,color,Yellow_029.jpg,Brownspot/BROWNSPOT1_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","206,166,54,54",0.0
+Yellow,color,Yellow_030.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","6,2,54,54",0.0
+Yellow,color,Yellow_031.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","107,143,50,50",0.0
+Yellow,color,Yellow_032.jpg,Brownspot/BROWNSPOT7_150.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","190,179,57,57",0.0
+Yellow,color,Yellow_033.jpg,Bacterialblight/BACTERIALBLIGHT_042.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","237,84,48,48",0.0
+Yellow,color,Yellow_034.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","232,206,62,62",0.0
+Yellow,color,Yellow_035.jpg,Blast/BLAST1_087.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","160,49,81,81",0.0
+Yellow,color,Yellow_036.jpg,Brownspot/BROWNSPOT7_178.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","230,22,55,55",0.0
+Yellow,color,Yellow_037.jpg,Brownspot/BROWNSPOT3_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","48,151,56,56",0.0
+Yellow,color,Yellow_038.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","11,212,49,49",0.0
+Yellow,color,Yellow_039.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","196,12,55,55",0.0
+Yellow,color,Yellow_040.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","137,79,49,49",0.0
+Yellow,color,Yellow_041.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","71,226,58,58",0.0
+Yellow,color,Yellow_042.jpg,Brownspot/BROWNSPOT7_053.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","195,199,61,61",0.0
+Yellow,color,Yellow_043.jpg,Brownspot/BROWNSPOT5_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","77,45,48,48",0.0
+Yellow,color,Yellow_044.jpg,Brownspot/BROWNSPOT4_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","41,153,52,52",0.0
+Yellow,color,Yellow_045.jpg,Blast/BLAST7_009.jpg,Blast,"recoloured leaf texture, target sRGB (215, 200, 55)","51,30,51,51",0.0
+Yellow,color,Yellow_046.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (215, 200, 55)","238,241,59,59",0.0
+Yellow,color,Yellow_047.jpg,Brownspot/BROWNSPOT3_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","68,230,55,55",0.0
+Yellow,color,Yellow_048.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","194,5,56,56",0.0
+Yellow,color,Yellow_049.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (215, 200, 55)","43,71,52,52",0.0
+LightYellow,color,LightYellow_000.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","92,208,65,65",0.0
+LightYellow,color,LightYellow_001.jpg,Brownspot/BROWNSPOT1_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","206,166,54,54",0.0
+LightYellow,color,LightYellow_002.jpg,Brownspot/BROWNSPOT7_053.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","195,199,61,61",0.0
+LightYellow,color,LightYellow_003.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","43,71,52,52",0.0
+LightYellow,color,LightYellow_004.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","152,194,48,48",0.0
+LightYellow,color,LightYellow_005.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","53,162,114,114",0.0
+LightYellow,color,LightYellow_006.jpg,Bacterialblight/BACTERAILBLIGHT3_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","37,31,49,49",0.0
+LightYellow,color,LightYellow_007.jpg,Brownspot/BROWNSPOT5_141.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","152,31,94,94",0.0
+LightYellow,color,LightYellow_008.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","11,212,49,49",0.0
+LightYellow,color,LightYellow_009.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","75,157,58,58",0.0
+LightYellow,color,LightYellow_010.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","2,5,50,50",0.0
+LightYellow,color,LightYellow_011.jpg,Blast/BLAST7_091.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","115,84,51,51",0.0
+LightYellow,color,LightYellow_012.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","194,5,56,56",0.0
+LightYellow,color,LightYellow_013.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","125,181,76,76",0.0
+LightYellow,color,LightYellow_014.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","238,241,59,59",0.0
+LightYellow,color,LightYellow_015.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","91,243,56,56",0.0
+LightYellow,color,LightYellow_016.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","103,36,66,66",0.0
+LightYellow,color,LightYellow_017.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","206,227,53,53",0.0
+LightYellow,color,LightYellow_018.jpg,Brownspot/BROWNSPOT3_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","68,230,55,55",0.0
+LightYellow,color,LightYellow_019.jpg,Brownspot/BROWNSPOT7_150.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","190,179,57,57",0.0
+LightYellow,color,LightYellow_020.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","27,226,61,61",0.0
+LightYellow,color,LightYellow_021.jpg,Blast/BLAST6_001.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","189,86,48,48",0.0
+LightYellow,color,LightYellow_022.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","63,80,65,65",0.0
+LightYellow,color,LightYellow_023.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","107,143,50,50",0.0
+LightYellow,color,LightYellow_024.jpg,Blast/BLAST7_009.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","51,30,51,51",0.0
+LightYellow,color,LightYellow_025.jpg,Blast/BLAST1_091.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","147,209,50,50",0.0
+LightYellow,color,LightYellow_026.jpg,Brownspot/BROWNSPOT3_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","48,151,56,56",0.0
+LightYellow,color,LightYellow_027.jpg,Brownspot/BROWNSPOT6_091.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","27,203,51,51",0.0
+LightYellow,color,LightYellow_028.jpg,Blast/BLAST7_087.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","106,91,98,98",0.0
+LightYellow,color,LightYellow_029.jpg,Blast/BLAST7_051.JPG,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","47,150,54,54",0.0
+LightYellow,color,LightYellow_030.jpg,Brownspot/BROWNSPOT4_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","41,153,52,52",0.0
+LightYellow,color,LightYellow_031.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","6,2,54,54",0.0
+LightYellow,color,LightYellow_032.jpg,Brownspot/BROWNSPOT7_178.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","230,22,55,55",0.0
+LightYellow,color,LightYellow_033.jpg,Blast/BLAST5_081.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","148,171,50,50",0.0
+LightYellow,color,LightYellow_034.jpg,Bacterialblight/BACTERAILBLIGHT4_043.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","245,170,49,49",0.0
+LightYellow,color,LightYellow_035.jpg,Brownspot/BROWNSPOT3_047.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","143,224,65,65",0.0
+LightYellow,color,LightYellow_036.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","226,132,52,52",0.0
+LightYellow,color,LightYellow_037.jpg,Bacterialblight/BACTERAILBLIGHT3_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","15,9,65,65",0.0
+LightYellow,color,LightYellow_038.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","232,206,62,62",0.0
+LightYellow,color,LightYellow_039.jpg,Blast/BLAST7_081.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","197,188,53,53",0.0
+LightYellow,color,LightYellow_040.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","71,226,58,58",0.0
+LightYellow,color,LightYellow_041.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","137,79,49,49",0.0
+LightYellow,color,LightYellow_042.jpg,Blast/BLAST1_087.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","160,49,81,81",0.0
+LightYellow,color,LightYellow_043.jpg,Brownspot/brownspot_orig_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","105,106,49,49",0.0
+LightYellow,color,LightYellow_044.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","196,12,55,55",0.0
+LightYellow,color,LightYellow_045.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (232, 226, 155)","175,132,64,64",0.0
+LightYellow,color,LightYellow_046.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","147,161,49,49",0.0
+LightYellow,color,LightYellow_047.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","195,207,49,49",0.0
+LightYellow,color,LightYellow_048.jpg,Blast/BLAST7_003.jpg,Blast,"recoloured leaf texture, target sRGB (232, 226, 155)","125,48,80,80",0.0
+LightYellow,color,LightYellow_049.jpg,Brownspot/BROWNSPOT5_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (232, 226, 155)","77,45,48,48",0.0
+PaleGreen,color,PaleGreen_000.jpg,Brownspot/BROWNSPOT7_178.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","230,22,55,55",0.0
+PaleGreen,color,PaleGreen_001.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","125,181,76,76",0.0
+PaleGreen,color,PaleGreen_002.jpg,Blast/BLAST1_087.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","160,49,81,81",0.0
+PaleGreen,color,PaleGreen_003.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","43,71,52,52",0.0
+PaleGreen,color,PaleGreen_004.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","47,60,69,69",0.0
+PaleGreen,color,PaleGreen_005.jpg,Blast/BLAST7_081.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","197,188,53,53",0.0
+PaleGreen,color,PaleGreen_006.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","206,227,53,53",0.0
+PaleGreen,color,PaleGreen_007.jpg,Brownspot/BROWNSPOT3_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","68,230,55,55",0.0
+PaleGreen,color,PaleGreen_008.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","196,12,55,55",0.0
+PaleGreen,color,PaleGreen_009.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","175,132,64,64",0.0
+PaleGreen,color,PaleGreen_010.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","27,226,61,61",0.0
+PaleGreen,color,PaleGreen_011.jpg,Bacterialblight/BACTERAILBLIGHT4_043.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","245,170,49,49",0.0
+PaleGreen,color,PaleGreen_012.jpg,Brownspot/BROWNSPOT3_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","48,151,56,56",0.0
+PaleGreen,color,PaleGreen_013.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","91,243,56,56",0.0
+PaleGreen,color,PaleGreen_014.jpg,Blast/BLAST7_091.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","115,84,51,51",0.0
+PaleGreen,color,PaleGreen_015.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","6,2,54,54",0.0
+PaleGreen,color,PaleGreen_016.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","71,226,58,58",0.0
+PaleGreen,color,PaleGreen_017.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","167,183,53,53",0.0
+PaleGreen,color,PaleGreen_018.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","137,79,49,49",0.0
+PaleGreen,color,PaleGreen_019.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","63,80,65,65",0.0
+PaleGreen,color,PaleGreen_020.jpg,Brownspot/BROWNSPOT7_053.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","195,199,61,61",0.0
+PaleGreen,color,PaleGreen_021.jpg,Blast/BLAST7_009.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","51,30,51,51",0.0
+PaleGreen,color,PaleGreen_022.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","147,161,49,49",0.0
+PaleGreen,color,PaleGreen_023.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","11,212,49,49",0.0
+PaleGreen,color,PaleGreen_024.jpg,Blast/BLAST7_003.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","125,48,80,80",0.0
+PaleGreen,color,PaleGreen_025.jpg,Brownspot/brownspot_orig_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","105,106,49,49",0.0
+PaleGreen,color,PaleGreen_026.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","152,194,48,48",0.0
+PaleGreen,color,PaleGreen_027.jpg,Brownspot/BROWNSPOT4_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","41,153,52,52",0.0
+PaleGreen,color,PaleGreen_028.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","53,162,114,114",0.0
+PaleGreen,color,PaleGreen_029.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","232,206,62,62",0.0
+PaleGreen,color,PaleGreen_030.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","75,157,58,58",0.0
+PaleGreen,color,PaleGreen_031.jpg,Brownspot/BROWNSPOT5_141.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","152,31,94,94",0.0
+PaleGreen,color,PaleGreen_032.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","194,5,56,56",0.0
+PaleGreen,color,PaleGreen_033.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","92,208,65,65",0.0
+PaleGreen,color,PaleGreen_034.jpg,Brownspot/BROWNSPOT5_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","77,45,48,48",0.0
+PaleGreen,color,PaleGreen_035.jpg,Bacterialblight/BACTERAILBLIGHT3_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","37,31,49,49",0.0
+PaleGreen,color,PaleGreen_036.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","195,196,54,54",0.0
+PaleGreen,color,PaleGreen_037.jpg,Blast/BLAST5_081.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","148,171,50,50",0.0
+PaleGreen,color,PaleGreen_038.jpg,Brownspot/BROWNSPOT7_150.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","190,179,57,57",0.0
+PaleGreen,color,PaleGreen_039.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","238,241,59,59",0.0
+PaleGreen,color,PaleGreen_040.jpg,Blast/BLAST9_091.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","105,40,93,93",0.0
+PaleGreen,color,PaleGreen_041.jpg,Brownspot/BROWNSPOT1_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","206,166,54,54",0.0
+PaleGreen,color,PaleGreen_042.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","195,207,49,49",0.0
+PaleGreen,color,PaleGreen_043.jpg,Brownspot/BROWNSPOT6_091.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","27,203,51,51",0.0
+PaleGreen,color,PaleGreen_044.jpg,Brownspot/BROWNSPOT2_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (170, 198, 125)","221,172,65,65",0.0
+PaleGreen,color,PaleGreen_045.jpg,Blast/BLAST1_091.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","147,209,50,50",0.0
+PaleGreen,color,PaleGreen_046.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (170, 198, 125)","2,5,50,50",0.0
+PaleGreen,color,PaleGreen_047.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","226,132,52,52",0.0
+PaleGreen,color,PaleGreen_048.jpg,Blast/BLAST7_051.JPG,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","47,150,54,54",0.0
+PaleGreen,color,PaleGreen_049.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (170, 198, 125)","107,143,50,50",0.0
+GrayishGreen,color,GrayishGreen_000.jpg,Brownspot/BROWNSPOT7_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","214,68,48,48",0.0
+GrayishGreen,color,GrayishGreen_001.jpg,Brownspot/BROWNSPOT3_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","48,151,56,56",0.0
+GrayishGreen,color,GrayishGreen_002.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","196,12,55,55",0.0
+GrayishGreen,color,GrayishGreen_003.jpg,Blast/BLAST7_009.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","51,30,51,51",0.0
+GrayishGreen,color,GrayishGreen_004.jpg,Blast/BLAST7_081.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","197,188,53,53",0.0
+GrayishGreen,color,GrayishGreen_005.jpg,Brownspot/BROWNSPOT5_141.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","152,31,94,94",0.0
+GrayishGreen,color,GrayishGreen_006.jpg,Bacterialblight/BACTERAILBLIGHT3_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","37,31,49,49",0.0
+GrayishGreen,color,GrayishGreen_007.jpg,Blast/BLAST6_001.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","189,86,48,48",0.0
+GrayishGreen,color,GrayishGreen_008.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","175,132,64,64",0.0
+GrayishGreen,color,GrayishGreen_009.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","238,241,59,59",0.0
+GrayishGreen,color,GrayishGreen_010.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","92,208,65,65",0.0
+GrayishGreen,color,GrayishGreen_011.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","6,2,54,54",0.0
+GrayishGreen,color,GrayishGreen_012.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","195,207,49,49",0.0
+GrayishGreen,color,GrayishGreen_013.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","2,5,50,50",0.0
+GrayishGreen,color,GrayishGreen_014.jpg,Brownspot/BROWNSPOT4_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","41,153,52,52",0.0
+GrayishGreen,color,GrayishGreen_015.jpg,Brownspot/BROWNSPOT3_047.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","143,224,65,65",0.0
+GrayishGreen,color,GrayishGreen_016.jpg,Brownspot/BROWNSPOT7_150.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","190,179,57,57",0.0
+GrayishGreen,color,GrayishGreen_017.jpg,Blast/BLAST1_087.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","160,49,81,81",0.0
+GrayishGreen,color,GrayishGreen_018.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","195,196,54,54",0.0
+GrayishGreen,color,GrayishGreen_019.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","125,181,76,76",0.0
+GrayishGreen,color,GrayishGreen_020.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","206,227,53,53",0.0
+GrayishGreen,color,GrayishGreen_021.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","91,243,56,56",0.0
+GrayishGreen,color,GrayishGreen_022.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","194,5,56,56",0.0
+GrayishGreen,color,GrayishGreen_023.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","47,60,69,69",0.0
+GrayishGreen,color,GrayishGreen_024.jpg,Bacterialblight/BACTERIALBLIGHT_042.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","237,84,48,48",0.0
+GrayishGreen,color,GrayishGreen_025.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","53,162,114,114",0.0
+GrayishGreen,color,GrayishGreen_026.jpg,Brownspot/BROWNSPOT6_091.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","27,203,51,51",0.0
+GrayishGreen,color,GrayishGreen_027.jpg,Blast/BLAST5_081.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","148,171,50,50",0.0
+GrayishGreen,color,GrayishGreen_028.jpg,Blast/BLAST1_091.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","147,209,50,50",0.0
+GrayishGreen,color,GrayishGreen_029.jpg,Blast/BLAST7_051.JPG,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","47,150,54,54",0.0
+GrayishGreen,color,GrayishGreen_030.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","43,71,52,52",0.0
+GrayishGreen,color,GrayishGreen_031.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","167,183,53,53",0.0
+GrayishGreen,color,GrayishGreen_032.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","107,143,50,50",0.0
+GrayishGreen,color,GrayishGreen_033.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","137,79,49,49",0.0
+GrayishGreen,color,GrayishGreen_034.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","11,212,49,49",0.0
+GrayishGreen,color,GrayishGreen_035.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","103,36,66,66",0.0
+GrayishGreen,color,GrayishGreen_036.jpg,Blast/BLAST7_087.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","106,91,98,98",0.0
+GrayishGreen,color,GrayishGreen_037.jpg,Blast/BLAST9_091.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","105,40,93,93",0.0
+GrayishGreen,color,GrayishGreen_038.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","147,161,49,49",0.0
+GrayishGreen,color,GrayishGreen_039.jpg,Brownspot/BROWNSPOT6_169.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","152,194,48,48",0.0
+GrayishGreen,color,GrayishGreen_040.jpg,Blast/BLAST7_091.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","115,84,51,51",0.0
+GrayishGreen,color,GrayishGreen_041.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","75,157,58,58",0.0
+GrayishGreen,color,GrayishGreen_042.jpg,Brownspot/BROWNSPOT5_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","77,45,48,48",0.0
+GrayishGreen,color,GrayishGreen_043.jpg,Brownspot/BROWNSPOT3_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","68,230,55,55",0.0
+GrayishGreen,color,GrayishGreen_044.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (120, 140, 108)","226,132,52,52",0.0
+GrayishGreen,color,GrayishGreen_045.jpg,Brownspot/BROWNSPOT4_063.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","232,206,62,62",0.0
+GrayishGreen,color,GrayishGreen_046.jpg,Brownspot/BROWNSPOT2_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","221,172,65,65",0.0
+GrayishGreen,color,GrayishGreen_047.jpg,Brownspot/BROWNSPOT5_161.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","184,144,56,56",0.0
+GrayishGreen,color,GrayishGreen_048.jpg,Brownspot/BROWNSPOT1_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (120, 140, 108)","206,166,54,54",0.0
+GrayishGreen,color,GrayishGreen_049.jpg,Bacterialblight/BACTERAILBLIGHT3_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (120, 140, 108)","15,9,65,65",0.0
+Green,color,Green_000.jpg,Blast/BLAST7_087.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","106,91,98,98",0.0
+Green,color,Green_001.jpg,Brownspot/BROWNSPOT3_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","68,230,55,55",0.0
+Green,color,Green_002.jpg,Blast/BLAST1_087.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","160,49,81,81",0.0
+Green,color,Green_003.jpg,Blast/BLAST2_091.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","226,132,52,52",0.0
+Green,color,Green_004.jpg,Bacterialblight/BACTERIALBLIGHT_042.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","237,84,48,48",0.0
+Green,color,Green_005.jpg,Brownspot/BROWNSPOT7_053.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","195,199,61,61",0.0
+Green,color,Green_006.jpg,Brownspot/BROWNSPOT5_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","77,45,48,48",0.0
+Green,color,Green_007.jpg,Blast/BLAST4_118.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","107,143,50,50",0.0
+Green,color,Green_008.jpg,Bacterialblight/BACTERAILBLIGHT3_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","71,226,58,58",0.0
+Green,color,Green_009.jpg,Blast/BLAST7_091.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","115,84,51,51",0.0
+Green,color,Green_010.jpg,Brownspot/BROWNSPOT7_079.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","194,5,56,56",0.0
+Green,color,Green_011.jpg,Bacterialblight/BACTERAILBLIGHT4_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","103,36,66,66",0.0
+Green,color,Green_012.jpg,Bacterialblight/BACTERIALBLIGHT1_036.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","196,12,55,55",0.0
+Green,color,Green_013.jpg,Bacterialblight/BACTERIALBLIGHT1_001.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","175,132,64,64",0.0
+Green,color,Green_014.jpg,Blast/BLAST7_051.JPG,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","47,150,54,54",0.0
+Green,color,Green_015.jpg,Brownspot/brownspot_orig_093.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","105,106,49,49",0.0
+Green,color,Green_016.jpg,Blast/BLAST2_063.JPG,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","195,196,54,54",0.0
+Green,color,Green_017.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","92,208,65,65",0.0
+Green,color,Green_018.jpg,Bacterialblight/BACTERIALBLIGHT2_016.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","91,243,56,56",0.0
+Green,color,Green_019.jpg,Blast/BLAST9_091.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","105,40,93,93",0.0
+Green,color,Green_020.jpg,Blast/BLAST7_003.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","125,48,80,80",0.0
+Green,color,Green_021.jpg,Blast/BLAST5_118.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","147,161,49,49",0.0
+Green,color,Green_022.jpg,Brownspot/BROWNSPOT7_178.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","230,22,55,55",0.0
+Green,color,Green_023.jpg,Brownspot/BROWNSPOT1_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","206,166,54,54",0.0
+Green,color,Green_024.jpg,Blast/BLAST7_081.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","197,188,53,53",0.0
+Green,color,Green_025.jpg,Blast/BLAST3_001.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","47,60,69,69",0.0
+Green,color,Green_026.jpg,Bacterialblight/BACTERAILBLIGHT3_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","15,9,65,65",0.0
+Green,color,Green_027.jpg,Brownspot/BROWNSPOT3_082.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","11,212,49,49",0.0
+Green,color,Green_028.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","167,183,53,53",0.0
+Green,color,Green_029.jpg,Brownspot/BROWNSPOT6_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","27,226,61,61",0.0
+Green,color,Green_030.jpg,Brownspot/BROWNSPOT7_071.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","214,68,48,48",0.0
+Green,color,Green_031.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","6,2,54,54",0.0
+Green,color,Green_032.jpg,Bacterialblight/BACTERAILBLIGHT5_250.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","2,5,50,50",0.0
+Green,color,Green_033.jpg,Brownspot/BROWNSPOT1_115.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","125,181,76,76",0.0
+Green,color,Green_034.jpg,Blast/BLAST6_160.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","63,80,65,65",0.0
+Green,color,Green_035.jpg,Blast/BLAST1_091.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","147,209,50,50",0.0
+Green,color,Green_036.jpg,Brownspot/BROWNSPOT5_190.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","195,207,49,49",0.0
+Green,color,Green_037.jpg,Blast/BLAST3_160.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","137,79,49,49",0.0
+Green,color,Green_038.jpg,Brownspot/BROWNSPOT5_141.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","152,31,94,94",0.0
+Green,color,Green_039.jpg,Brownspot/BROWNSPOT3_047.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","143,224,65,65",0.0
+Green,color,Green_040.jpg,Brownspot/BROWNSPOT1_152.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","75,157,58,58",0.0
+Green,color,Green_041.jpg,Brownspot/BROWNSPOT1_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","43,71,52,52",0.0
+Green,color,Green_042.jpg,Brownspot/BROWNSPOT1_041.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","206,227,53,53",0.0
+Green,color,Green_043.jpg,Brownspot/BROWNSPOT4_148.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","41,153,52,52",0.0
+Green,color,Green_044.jpg,Blast/BLAST6_001.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","189,86,48,48",0.0
+Green,color,Green_045.jpg,Blast/BLAST1_009.jpg,Blast,"recoloured leaf texture, target sRGB (60, 120, 40)","53,162,114,114",0.0
+Green,color,Green_046.jpg,Bacterialblight/BACTERAILBLIGHT4_212.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","238,241,59,59",0.0
+Green,color,Green_047.jpg,Bacterialblight/BACTERAILBLIGHT4_043.jpg,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","245,170,49,49",0.0
+Green,color,Green_048.jpg,Bacterialblight/BACTERAILBLIGHT4_205.JPG,BacterialBlight,"recoloured leaf texture, target sRGB (60, 120, 40)","236,66,63,63",0.0
+Green,color,Green_049.jpg,Brownspot/BROWNSPOT5_161.jpg,BrownSpot,"recoloured leaf texture, target sRGB (60, 120, 40)","184,144,56,56",0.0
+Circular,shape,Circular_000.jpg,Brownspot/brownspot_rotated_044.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"173,238,52,52",0.0
+Circular,shape,Circular_001.jpg,Blast/BLAST3_038.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"144,179,49,49",0.0
+Circular,shape,Circular_002.jpg,Brownspot/BROWNSPOT1_068.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"104,167,53,53",0.0
+Circular,shape,Circular_003.jpg,Blast/BLAST2_130.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"142,165,55,55",0.0
+Circular,shape,Circular_004.jpg,Blast/BLAST5_003.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"65,240,60,60",0.0
+Circular,shape,Circular_005.jpg,Bacterialblight/BACTERAILBLIGHT4_073.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"96,244,50,50",0.0
+Circular,shape,Circular_006.jpg,Blast/BLAST3_003.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"155,21,83,83",0.0
+Circular,shape,Circular_007.jpg,Bacterialblight/BACTERAILBLIGHT4_001.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"153,241,56,56",0.0
+Circular,shape,Circular_008.jpg,Blast/BLAST9_087.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"61,202,83,83",0.0
+Circular,shape,Circular_009.jpg,Bacterialblight/BACTERAILBLIGHT4_036.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"9,225,49,49",0.0
+Circular,shape,Circular_010.jpg,Brownspot/BROWNSPOT6_146.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"196,144,63,63",0.0
+Circular,shape,Circular_011.jpg,Blast/BLAST9_130.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"181,40,49,49",0.0
+Circular,shape,Circular_012.jpg,Blast/BLAST4_013.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"176,118,68,68",0.0
+Circular,shape,Circular_013.jpg,Brownspot/brownspot_rotated_079.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"163,225,51,51",0.0
+Circular,shape,Circular_014.jpg,Bacterialblight/BACTERIALBLIGHT_109.JPG,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"227,178,53,53",0.0
+Circular,shape,Circular_015.jpg,Bacterialblight/BACTERAILBLIGHT4_249.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"4,169,49,49",0.0
+Circular,shape,Circular_016.jpg,Bacterialblight/BACTERIALBLIGHT2_037.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"21,167,54,54",0.0
+Circular,shape,Circular_017.jpg,Brownspot/BROWNSPOT7_082.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"154,171,69,69",0.0
+Circular,shape,Circular_018.jpg,Brownspot/brownspot_orig_045.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"74,14,57,57",0.0
+Circular,shape,Circular_019.jpg,Blast/BLAST3_081.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"190,217,51,51",0.0
+Circular,shape,Circular_020.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"26,89,48,48",0.0
+Circular,shape,Circular_021.jpg,Bacterialblight/BACTERIALBLIGHT2_116.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"4,236,58,58",0.0
+Circular,shape,Circular_022.jpg,Blast/BLAST3_013.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"118,128,60,60",0.0
+Circular,shape,Circular_023.jpg,Brownspot/BROWNSPOT2_146.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"142,200,64,64",0.0
+Circular,shape,Circular_024.jpg,Blast/BLAST3_009.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"87,164,49,49",0.0
+Circular,shape,Circular_025.jpg,Brownspot/BROWNSPOT5_184.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"131,29,49,49",0.0
+Circular,shape,Circular_026.jpg,Brownspot/brownspot_orig_029.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"178,104,54,54",0.0
+Circular,shape,Circular_027.jpg,Brownspot/BROWNSPOT3_042.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"55,176,68,68",0.0
+Circular,shape,Circular_028.jpg,Brownspot/BROWNSPOT1_192.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"76,61,82,82",0.0
+Circular,shape,Circular_029.jpg,Blast/BLAST3_122.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"139,96,62,62",0.0
+Circular,shape,Circular_030.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"163,204,54,54",0.0
+Circular,shape,Circular_031.jpg,Blast/BLAST3_091.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"230,49,52,52",0.0
+Circular,shape,Circular_032.jpg,Bacterialblight/BACTERAILBLIGHT5_147.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"52,37,50,50",0.0
+Circular,shape,Circular_033.jpg,Brownspot/BROWNSPOT1_079.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"197,170,84,84",0.0
+Circular,shape,Circular_034.jpg,Bacterialblight/BACTERIALBLIGHT_116.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"237,28,48,48",0.0
+Circular,shape,Circular_035.jpg,Brownspot/BROWNSPOT4_124.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"29,113,63,63",0.0
+Circular,shape,Circular_036.jpg,Blast/BLAST5_160.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"43,102,61,61",0.0
+Circular,shape,Circular_037.jpg,Brownspot/BROWNSPOT4_169.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"92,220,65,65",0.0
+Circular,shape,Circular_038.jpg,Brownspot/brownspot_orig_074.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"12,54,71,71",0.0
+Circular,shape,Circular_039.jpg,Bacterialblight/BACTERAILBLIGHT3_183.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"195,70,57,57",0.0
+Circular,shape,Circular_040.jpg,Blast/BLAST9_013.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"47,26,48,48",0.0
+Circular,shape,Circular_041.jpg,Blast/BLAST6_001.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"99,192,57,57",0.0
+Circular,shape,Circular_042.jpg,Brownspot/BROWNSPOT2_124.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"66,225,51,51",0.0
+Circular,shape,Circular_043.jpg,Blast/BLAST5_081.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"169,22,62,62",0.0
+Circular,shape,Circular_044.jpg,Brownspot/BROWNSPOT2_141.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"121,190,49,49",0.0
+Circular,shape,Circular_045.jpg,Blast/BLAST6_051.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"208,60,68,68",0.0
+Circular,shape,Circular_046.jpg,Brownspot/BROWNSPOT7_093.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"114,140,51,51",0.0
+Circular,shape,Circular_047.jpg,Brownspot/BROWNSPOT4_053.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"165,12,64,64",0.0
+Circular,shape,Circular_048.jpg,Brownspot/BROWNSPOT1_053.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"168,31,59,59",0.0
+Circular,shape,Circular_049.jpg,Blast/BLAST8_009.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"109,210,71,71",0.0
+Oval,shape,Oval_000.jpg,Blast/BLAST3_038.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"144,179,49,49",0.0
+Oval,shape,Oval_001.jpg,Bacterialblight/BACTERIALBLIGHT2_037.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"21,167,54,54",0.0
+Oval,shape,Oval_002.jpg,Bacterialblight/BACTERIALBLIGHT2_171.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"153,180,61,61",0.0
+Oval,shape,Oval_003.jpg,Bacterialblight/BACTERAILBLIGHT5_116.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"227,217,70,70",0.0
+Oval,shape,Oval_004.jpg,Blast/BLAST3_081.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"190,217,51,51",0.0
+Oval,shape,Oval_005.jpg,Blast/BLAST4_013.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"176,118,68,68",0.0
+Oval,shape,Oval_006.jpg,Blast/BLAST6_001.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"99,192,57,57",0.0
+Oval,shape,Oval_007.jpg,Bacterialblight/BACTERAILBLIGHT4_001.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"153,241,56,56",0.0
+Oval,shape,Oval_008.jpg,Bacterialblight/BACTERIALBLIGHT_109.JPG,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"227,178,53,53",0.0
+Oval,shape,Oval_009.jpg,Bacterialblight/BACTERAILBLIGHT4_036.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"9,225,49,49",0.0
+Oval,shape,Oval_010.jpg,Blast/BLAST6_009.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"103,110,74,74",0.0
+Oval,shape,Oval_011.jpg,Brownspot/BROWNSPOT2_141.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"121,190,49,49",0.0
+Oval,shape,Oval_012.jpg,Bacterialblight/BACTERAILBLIGHT4_073.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"96,244,50,50",0.0
+Oval,shape,Oval_013.jpg,Brownspot/brownspot_orig_093.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"233,12,52,52",0.0
+Oval,shape,Oval_014.jpg,Brownspot/BROWNSPOT7_082.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"154,171,69,69",0.0
+Oval,shape,Oval_015.jpg,Blast/BLAST9_013.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"47,26,48,48",0.0
+Oval,shape,Oval_016.jpg,Blast/BLAST9_130.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"181,40,49,49",0.0
+Oval,shape,Oval_017.jpg,Brownspot/BROWNSPOT2_146.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"142,200,64,64",0.0
+Oval,shape,Oval_018.jpg,Bacterialblight/BACTERAILBLIGHT3_183.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"195,70,57,57",0.0
+Oval,shape,Oval_019.jpg,Brownspot/BROWNSPOT1_068.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"104,167,53,53",0.0
+Oval,shape,Oval_020.jpg,Brownspot/brownspot_rotated_044.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"173,238,52,52",0.0
+Oval,shape,Oval_021.jpg,Blast/BLAST5_160.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"43,102,61,61",0.0
+Oval,shape,Oval_022.jpg,Blast/BLAST2_130.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"142,165,55,55",0.0
+Oval,shape,Oval_023.jpg,Bacterialblight/BACTERAILBLIGHT4_116.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"16,13,50,50",0.0
+Oval,shape,Oval_024.jpg,Blast/BLAST7_001.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"29,22,63,63",0.0
+Oval,shape,Oval_025.jpg,Blast/BLAST6_051.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"208,60,68,68",0.0
+Oval,shape,Oval_026.jpg,Blast/BLAST5_003.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"65,240,60,60",0.0
+Oval,shape,Oval_027.jpg,Blast/BLAST3_091.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"230,49,52,52",0.0
+Oval,shape,Oval_028.jpg,Blast/BLAST3_013.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"118,128,60,60",0.0
+Oval,shape,Oval_029.jpg,Brownspot/BROWNSPOT2_124.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"66,225,51,51",0.0
+Oval,shape,Oval_030.jpg,Brownspot/BROWNSPOT2_170.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"163,56,59,59",0.0
+Oval,shape,Oval_031.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"26,89,48,48",0.0
+Oval,shape,Oval_032.jpg,Blast/BLAST2_160.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"106,244,55,55",0.0
+Oval,shape,Oval_033.jpg,Brownspot/brownspot_rotated_079.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"163,225,51,51",0.0
+Oval,shape,Oval_034.jpg,Brownspot/BROWNSPOT1_192.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"76,61,82,82",0.0
+Oval,shape,Oval_035.jpg,Brownspot/BROWNSPOT7_093.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"114,140,51,51",0.0
+Oval,shape,Oval_036.jpg,Brownspot/brownspot_orig_029.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"178,104,54,54",0.0
+Oval,shape,Oval_037.jpg,Brownspot/brownspot_orig_074.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"12,54,71,71",0.0
+Oval,shape,Oval_038.jpg,Blast/BLAST3_122.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"139,96,62,62",0.0
+Oval,shape,Oval_039.jpg,Brownspot/brownspot_orig_045.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"74,14,57,57",0.0
+Oval,shape,Oval_040.jpg,Brownspot/BROWNSPOT4_124.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"29,113,63,63",0.0
+Oval,shape,Oval_041.jpg,Bacterialblight/BACTERAILBLIGHT5_147.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"52,37,50,50",0.0
+Oval,shape,Oval_042.jpg,Blast/BLAST3_130.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"178,84,59,59",0.0
+Oval,shape,Oval_043.jpg,Brownspot/BROWNSPOT1_053.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"168,31,59,59",0.0
+Oval,shape,Oval_044.jpg,Brownspot/BROWNSPOT4_169.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"92,220,65,65",0.0
+Oval,shape,Oval_045.jpg,Brownspot/BROWNSPOT2_096.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"65,1,50,50",0.0
+Oval,shape,Oval_046.jpg,Bacterialblight/BACTERIALBLIGHT1_249.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"165,15,51,51",0.0
+Oval,shape,Oval_047.jpg,Blast/BLAST3_003.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"155,21,83,83",0.0
+Oval,shape,Oval_048.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"163,204,54,54",0.0
+Oval,shape,Oval_049.jpg,Blast/BLAST5_081.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"169,22,62,62",0.0
+Eye,shape,Eye_000.jpg,Bacterialblight/BACTERAILBLIGHT4_073.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"96,244,50,50",0.0
+Eye,shape,Eye_001.jpg,Brownspot/brownspot_orig_029.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"178,104,54,54",0.0
+Eye,shape,Eye_002.jpg,Blast/BLAST3_122.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"139,96,62,62",0.0
+Eye,shape,Eye_003.jpg,Brownspot/BROWNSPOT1_079.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"197,170,84,84",0.0
+Eye,shape,Eye_004.jpg,Brownspot/BROWNSPOT4_124.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"29,113,63,63",0.0
+Eye,shape,Eye_005.jpg,Brownspot/BROWNSPOT7_093.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"114,140,51,51",0.0
+Eye,shape,Eye_006.jpg,Blast/BLAST3_091.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"230,49,52,52",0.0
+Eye,shape,Eye_007.jpg,Bacterialblight/BACTERIALBLIGHT1_249.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"165,15,51,51",0.0
+Eye,shape,Eye_008.jpg,Bacterialblight/BACTERAILBLIGHT3_147.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"28,68,52,52",0.0
+Eye,shape,Eye_009.jpg,Blast/BLAST6_051.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"208,60,68,68",0.0
+Eye,shape,Eye_010.jpg,Brownspot/brownspot_rotated_044.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"173,238,52,52",0.0
+Eye,shape,Eye_011.jpg,Blast/BLAST6_001.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"99,192,57,57",0.0
+Eye,shape,Eye_012.jpg,Blast/BLAST6_009.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"103,110,74,74",0.0
+Eye,shape,Eye_013.jpg,Brownspot/BROWNSPOT1_192.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"76,61,82,82",0.0
+Eye,shape,Eye_014.jpg,Brownspot/brownspot_orig_074.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"12,54,71,71",0.0
+Eye,shape,Eye_015.jpg,Blast/BLAST3_009.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"87,164,49,49",0.0
+Eye,shape,Eye_016.jpg,Blast/BLAST3_013.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"118,128,60,60",0.0
+Eye,shape,Eye_017.jpg,Blast/BLAST5_003.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"65,240,60,60",0.0
+Eye,shape,Eye_018.jpg,Blast/BLAST9_013.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"47,26,48,48",0.0
+Eye,shape,Eye_019.jpg,Bacterialblight/BACTERAILBLIGHT5_116.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"227,217,70,70",0.0
+Eye,shape,Eye_020.jpg,Bacterialblight/BACTERAILBLIGHT4_001.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"153,241,56,56",0.0
+Eye,shape,Eye_021.jpg,Blast/BLAST5_160.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"43,102,61,61",0.0
+Eye,shape,Eye_022.jpg,Brownspot/BROWNSPOT5_184.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"131,29,49,49",0.0
+Eye,shape,Eye_023.jpg,Bacterialblight/BACTERIALBLIGHT2_116.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"4,236,58,58",0.0
+Eye,shape,Eye_024.jpg,Bacterialblight/BACTERIALBLIGHT_109.JPG,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"227,178,53,53",0.0
+Eye,shape,Eye_025.jpg,Brownspot/BROWNSPOT2_146.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"142,200,64,64",0.0
+Eye,shape,Eye_026.jpg,Blast/BLAST2_130.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"142,165,55,55",0.0
+Eye,shape,Eye_027.jpg,Brownspot/BROWNSPOT2_096.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"65,1,50,50",0.0
+Eye,shape,Eye_028.jpg,Blast/BLAST3_130.JPG,Blast,lesion outline drawn on leaf texture (brightness only),"178,84,59,59",0.0
+Eye,shape,Eye_029.jpg,Blast/BLAST7_001.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"29,22,63,63",0.0
+Eye,shape,Eye_030.jpg,Brownspot/brownspot_rotated_079.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"163,225,51,51",0.0
+Eye,shape,Eye_031.jpg,Blast/BLAST3_003.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"155,21,83,83",0.0
+Eye,shape,Eye_032.jpg,Bacterialblight/BACTERAILBLIGHT3_183.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"195,70,57,57",0.0
+Eye,shape,Eye_033.jpg,Blast/BLAST5_081.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"169,22,62,62",0.0
+Eye,shape,Eye_034.jpg,Brownspot/BROWNSPOT1_068.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"104,167,53,53",0.0
+Eye,shape,Eye_035.jpg,Bacterialblight/BACTERIALBLIGHT2_171.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"153,180,61,61",0.0
+Eye,shape,Eye_036.jpg,Brownspot/BROWNSPOT4_169.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"92,220,65,65",0.0
+Eye,shape,Eye_037.jpg,Brownspot/BROWNSPOT4_053.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"165,12,64,64",0.0
+Eye,shape,Eye_038.jpg,Brownspot/BROWNSPOT4_189.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"70,128,69,69",0.0
+Eye,shape,Eye_039.jpg,Bacterialblight/BACTERIALBLIGHT2_037.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"21,167,54,54",0.0
+Eye,shape,Eye_040.jpg,Blast/BLAST3_038.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"144,179,49,49",0.0
+Eye,shape,Eye_041.jpg,Bacterialblight/BACTERAILBLIGHT5_147.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"52,37,50,50",0.0
+Eye,shape,Eye_042.jpg,Bacterialblight/BACTERIALBLIGHT_205.JPG,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"26,89,48,48",0.0
+Eye,shape,Eye_043.jpg,Brownspot/BROWNSPOT2_021.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"163,204,54,54",0.0
+Eye,shape,Eye_044.jpg,Blast/BLAST8_009.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"109,210,71,71",0.0
+Eye,shape,Eye_045.jpg,Brownspot/BROWNSPOT5_016.jpg,BrownSpot,lesion outline drawn on leaf texture (brightness only),"206,34,81,81",0.0
+Eye,shape,Eye_046.jpg,Blast/BLAST2_160.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"106,244,55,55",0.0
+Eye,shape,Eye_047.jpg,Bacterialblight/BACTERAILBLIGHT4_249.jpg,BacterialBlight,lesion outline drawn on leaf texture (brightness only),"4,169,49,49",0.0
+Eye,shape,Eye_048.jpg,Blast/BLAST9_087.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"61,202,83,83",0.0
+Eye,shape,Eye_049.jpg,Blast/BLAST3_081.jpg,Blast,lesion outline drawn on leaf texture (brightness only),"190,217,51,51",0.0

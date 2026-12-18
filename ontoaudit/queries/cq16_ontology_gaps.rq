@@ -1,0 +1,17 @@
+# CQ16. Where can the ontology not support a check? For each disease and layer: the
+# positively sensitive concepts of a kind the ontology does not define for that disease
+# (UncheckedFeature), the concepts of a class the ontology contains but assigns to no
+# disease (UndefinedFeature), and the concepts with no ontology match (NoDomainMatch).
+# These are gaps in the ontology, reported apart from findings about the model.
+PREFIX oa: <https://w3id.org/ontoaudit#>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+
+SELECT ?disease ?layer ?check (GROUP_CONCAT(DISTINCT ?label; separator=", ") AS ?concepts) WHERE {
+  VALUES ?check { oa:UncheckedFeature oa:UndefinedFeature oa:NoDomainMatch }
+  ?res a sh:ValidationResult ; oa:category ?check ; sh:focusNode ?e .
+  ?e oa:targetClass ?disease ; oa:bottleneck ?layer .
+  OPTIONAL {
+    ?res sh:value ?c .
+    ?e oa:positivelySensitiveTo ?r . ?r oa:testedConcept ?c ; oa:conceptLabel ?label .
+  }
+} GROUP BY ?disease ?layer ?check ORDER BY ?disease ?layer ?check

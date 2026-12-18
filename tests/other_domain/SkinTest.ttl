@@ -1,0 +1,31 @@
+@prefix : <http://example.org/skintest#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+# Test fixture only: a small, invented skin-lesion ontology (not a medical resource).
+# Its feature kinds are not symptom / shape / colour but border, structure and pigment.
+<http://example.org/skintest> a owl:Ontology .
+:hasBorder a owl:ObjectProperty .  :hasStructure a owl:ObjectProperty .
+:hasPigment a owl:ObjectProperty . :seenAs a owl:ObjectProperty .     # groups features
+:SkinLesion a owl:Class .
+:BorderPattern a owl:Class . :DermoscopicStructure a owl:Class . :PigmentColour a owl:Class .
+:IrregularBorder rdfs:subClassOf :BorderPattern . :RegularBorder rdfs:subClassOf :BorderPattern .
+:RolledBorder rdfs:subClassOf :BorderPattern .
+:AtypicalNetwork rdfs:subClassOf :DermoscopicStructure . :RegularNetwork rdfs:subClassOf :DermoscopicStructure .
+:ArborizingVessels rdfs:subClassOf :DermoscopicStructure . :BlueWhiteVeil rdfs:subClassOf :DermoscopicStructure .
+:DarkBrown rdfs:subClassOf :PigmentColour . :LightBrown rdfs:subClassOf :PigmentColour .
+:Pink rdfs:subClassOf :PigmentColour . :BlueGray rdfs:subClassOf :PigmentColour .
+# flat equivalentClass definition
+:Melanoma owl:equivalentClass [ owl:intersectionOf ( :SkinLesion
+   [ a owl:Restriction ; owl:onProperty :hasBorder ; owl:someValuesFrom :IrregularBorder ]
+   [ a owl:Restriction ; owl:onProperty :hasStructure ; owl:someValuesFrom [ owl:unionOf ( :AtypicalNetwork :BlueWhiteVeil ) ] ]
+   [ a owl:Restriction ; owl:onProperty :hasPigment ; owl:someValuesFrom [ owl:unionOf ( :DarkBrown :BlueGray ) ] ] ) ] .
+# subClassOf definition
+:Nevus rdfs:subClassOf :SkinLesion ,
+   [ a owl:Restriction ; owl:onProperty :hasBorder ; owl:someValuesFrom :RegularBorder ] ,
+   [ a owl:Restriction ; owl:onProperty :hasStructure ; owl:someValuesFrom :RegularNetwork ] ,
+   [ a owl:Restriction ; owl:onProperty :hasPigment ; owl:someValuesFrom :LightBrown ] .
+# grouped definition; ArborizingVessels appears without a property (like SpotOnLeaf in RiceDO)
+:BasalCellCarcinoma rdfs:subClassOf :SkinLesion , [ a owl:Restriction ; owl:onProperty :seenAs ;
+   owl:someValuesFrom [ owl:intersectionOf ( :ArborizingVessels
+      [ a owl:Restriction ; owl:onProperty :hasBorder ; owl:someValuesFrom :RolledBorder ]
+      [ a owl:Restriction ; owl:onProperty :hasPigment ; owl:someValuesFrom :Pink ] ) ] ] .

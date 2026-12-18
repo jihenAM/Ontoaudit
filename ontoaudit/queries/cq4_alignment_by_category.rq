@@ -1,0 +1,15 @@
+# CQ4. Mean alignment per disease category, using the ontology's class hierarchy
+# (the direct named superclass of each disease, e.g. fungal, viral, bacterial).
+PREFIX oa: <https://w3id.org/ontoaudit#>
+PREFIX ex: <https://w3id.org/ontoaudit/data/>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+SELECT ?category (AVG(?a) AS ?meanAlignment) (COUNT(DISTINCT ?v) AS ?explanations) WHERE {
+  ?v oa:about ?e ; oa:alignment ?a .
+  ?e oa:targetClass ?d .
+  ?d rdfs:subClassOf ?category .
+  FILTER(isIRI(?category) && ?category != ?d)
+  FILTER EXISTS { ?category rdfs:subClassOf ?top . FILTER(isIRI(?top) && ?top != ?category) }
+} GROUP BY ?category ORDER BY DESC(?meanAlignment)

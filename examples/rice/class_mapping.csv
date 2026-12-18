@@ -1,0 +1,5 @@
+kind,name,iri
+class,BacterialBlight,http://purl.obolibrary.org/obo/RiceBacterialBlightDisease
+class,Blast,http://purl.obolibrary.org/obo/RiceBlastFungalDisease
+class,BrownSpot,http://purl.obolibrary.org/obo/RiceBrownSpotFungalDisease
+class,Tungro,http://purl.obolibrary.org/obo/RiceTungroViralDisease

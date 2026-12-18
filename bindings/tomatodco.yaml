@@ -1,0 +1,8 @@
+# TomatoDCO: flat equivalentClass definitions; automatic detection gives the same result.
+name: TomatoDCO
+features:
+  hasSymptom: {properties: [hasSymptom]}
+  hasShape:   {properties: [hasShape]}
+  hasColor:   {properties: [hasColor]}
+# prefixes removed before names are compared (concept side and ontology side)
+strip_prefixes: [color, colour, shape, texture, LeafOutline]

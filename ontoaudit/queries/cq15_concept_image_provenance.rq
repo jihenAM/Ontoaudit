@@ -1,0 +1,21 @@
+# CQ15. For every positive sensitivity: at which named layer was the CAV computed, which
+# splits do the concept's source images come from, and do they overlap the images the
+# model was trained on or the test images on which the TCAV scores were computed?
+PREFIX oa: <https://w3id.org/ontoaudit#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?model ?layerName ?disease ?concept ?nImages ?splits ?inTraining ?inTCAVTargets WHERE {
+  {
+    SELECT ?e ?r ?cs (COUNT(DISTINCT ?ci) AS ?nImages)
+           (GROUP_CONCAT(DISTINCT ?sp; separator=",") AS ?splits) WHERE {
+      ?e oa:positivelySensitiveTo ?r . ?r oa:usedCAV ?cav . ?cav prov:wasDerivedFrom ?cs .
+      ?cs a oa:ConceptImageSet ; prov:hadMember ?ci .
+      OPTIONAL { ?cs oa:sourceSplit ?sp }
+    } GROUP BY ?e ?r ?cs
+    HAVING (COUNT(DISTINCT ?ci) > 0)
+  }
+  ?e oa:model ?model ; oa:atLayer ?layer ; oa:targetClass ?disease .
+  ?layer oa:layerName ?layerName .
+  ?r oa:testedConcept ?concept .
+  OPTIONAL { ?cs oa:sourcesInTrainingSplit ?inTraining }
+  OPTIONAL { ?cs oa:sourcesInTCAVTargets ?inTCAVTargets }
+} ORDER BY ?model ?disease ?layerName ?concept

@@ -1,0 +1,25 @@
+@prefix : <http://example.org/wheatdo#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+<http://example.org/wheatdo> a owl:Ontology .
+# different property names than TomatoDCO / RiceDO
+:showsSymptom a owl:ObjectProperty .
+:lesionForm   a owl:ObjectProperty .
+:lesionTint   a owl:ObjectProperty .
+:occursAs     a owl:ObjectProperty .          # groups features (like abnormalityGroup)
+# roots
+:WheatDisease a owl:Class .
+:Sign a owl:Class .   :Form a owl:Class .   :Tint a owl:Class .
+:Pustule rdfs:subClassOf :Sign .  :Blotch rdfs:subClassOf :Sign .  :Chlorosis rdfs:subClassOf :Sign .
+:Stripe rdfs:subClassOf :Form .   :Round rdfs:subClassOf :Form .
+:Yellow rdfs:subClassOf :Tint .   :Orange rdfs:subClassOf :Tint .  :Brown rdfs:subClassOf :Tint .
+# YellowRust: grouped style, Pustule without showsSymptom (like SpotOnLeaf in RiceDO)
+:YellowRust rdfs:subClassOf :WheatDisease , [ a owl:Restriction ; owl:onProperty :occursAs ;
+   owl:someValuesFrom [ owl:intersectionOf ( :Pustule
+      [ a owl:Restriction ; owl:onProperty :lesionTint ; owl:someValuesFrom [ owl:unionOf ( :Yellow :Orange ) ] ]
+      [ a owl:Restriction ; owl:onProperty :lesionForm ; owl:someValuesFrom :Stripe ] ) ] ] .
+# SeptoriaTritici: flat equivalentClass style (like TomatoDCO)
+:SeptoriaTritici owl:equivalentClass [ owl:intersectionOf ( :WheatDisease
+      [ a owl:Restriction ; owl:onProperty :showsSymptom ; owl:someValuesFrom :Blotch ]
+      [ a owl:Restriction ; owl:onProperty :lesionTint ; owl:someValuesFrom :Brown ]
+      [ a owl:Restriction ; owl:onProperty :lesionForm ; owl:someValuesFrom :Round ] ) ] .

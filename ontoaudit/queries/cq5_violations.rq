@@ -1,0 +1,15 @@
+# CQ5. All SHACL violations (positive sensitivity to another disease's feature of a decisive kind,
+# by default a symptom or shape),
+# with the concepts involved.
+PREFIX oa: <https://w3id.org/ontoaudit#>
+PREFIX ex: <https://w3id.org/ontoaudit/data/>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+SELECT ?disease ?layer ?message (GROUP_CONCAT(DISTINCT ?label; separator=", ") AS ?concepts) WHERE {
+  ?r a sh:ValidationResult ; sh:focusNode ?e ; sh:resultSeverity sh:Violation ;
+     sh:resultMessage ?message ; sh:value ?c .
+  ?e oa:targetClass ?disease ; oa:bottleneck ?layer ; oa:positivelySensitiveTo ?rel .
+  ?rel oa:testedConcept ?c ; oa:conceptLabel ?label .
+} GROUP BY ?disease ?layer ?message ORDER BY ?disease ?layer

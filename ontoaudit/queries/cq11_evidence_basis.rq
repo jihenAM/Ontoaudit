@@ -1,0 +1,21 @@
+# CQ11. For every positive sensitivity: were the concept images made from the target
+# class's own images, from another disease's images, or independently of any class
+# (e.g. synthetic shapes and colours)?
+PREFIX oa: <https://w3id.org/ontoaudit#>
+# Class of the concept images: from the concept-level provenance table; if none is
+# given, from the class of each source image (image-level provenance), mapped to the ontology.
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?disease ?layer ?concept ?basis WHERE {
+  ?e a oa:ClassExplanation ; oa:targetClass ?disease ; oa:bottleneck ?layer ;
+     oa:positivelySensitiveTo ?r .
+  ?r oa:testedConcept ?concept ; oa:conceptImageSet ?cs .
+  BIND(EXISTS { ?cs prov:wasDerivedFrom/oa:imagesOfClass ?disease } ||
+       (NOT EXISTS { ?cs oa:generationMethod ?g1 } &&
+        EXISTS { ?cs prov:hadMember/prov:wasDerivedFrom/oa:classLabel ?l1 .
+                 ?m1 a oa:ConceptMapping ; oa:sourceName ?l1 ; oa:mappedTo ?disease }) AS ?own)
+  BIND(EXISTS { ?cs prov:wasDerivedFrom/oa:imagesOfClass ?any } ||
+       (NOT EXISTS { ?cs oa:generationMethod ?g2 } &&
+        EXISTS { ?cs prov:hadMember/prov:wasDerivedFrom/oa:classLabel ?l2 }) AS ?fromClass)
+  BIND(IF(?own, "own-class images",
+       IF(?fromClass, "other-class images", "class-independent")) AS ?basis)
+} ORDER BY ?disease ?layer ?basis

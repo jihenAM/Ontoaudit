@@ -1,0 +1,251 @@
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix oa:   <https://w3id.org/ontoaudit#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix earl: <http://www.w3.org/ns/earl#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+
+<https://w3id.org/ontoaudit> a owl:Ontology ;
+    dcterms:title "ontoaudit vocabulary"@en ;
+    dcterms:description "Terms for auditing class-level TCAV explanations against OWL disease ontologies: explanations, concept responses, expectations derived from the ontology, SHACL check categories, assessments, and the provenance of concept images (as subclasses of PROV-O classes)."@en ;
+    dcterms:creator "Jihen Amara", "Sheeba Samuel", "Birgitta König-Ries" ;
+    dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+    dcterms:created "2026-12-18"^^xsd:date ;
+    owl:versionIRI <https://w3id.org/ontoaudit/1.0> ;
+    owl:versionInfo "1.0" ;
+    vann:preferredNamespacePrefix "oa" ;
+    vann:preferredNamespaceUri "https://w3id.org/ontoaudit#" .
+
+oa:Model a owl:Class ;
+    rdfs:subClassOf prov:Entity ;
+    rdfs:label "Model"@en ;
+    rdfs:comment "A trained image classifier whose class-level explanations are audited."@en .
+
+
+# ontoaudit vocabulary (https://w3id.org/ontoaudit#).
+# The w3id.org redirect is being registered; until then the IRIs do not resolve.
+
+oa:ClassExplanation a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:comment "The TCAV results of one model for one target class at one layer. Class-level evidence: it describes how often the class score rises in a concept's direction across the class's images, not why an individual prediction was made." .
+oa:ConceptResponse a owl:Class ;
+    rdfs:comment "The TCAV test of one concept within a class-level explanation, with its statistics." .
+oa:EvidenceStatus a owl:Class ;
+    rdfs:comment "Outcome of the test of a concept against random concepts." .
+oa:AboveRandom a oa:EvidenceStatus ;
+    rdfs:comment "p below the (corrected) threshold and mean TCAV score above the random mean." .
+oa:BelowRandom a oa:EvidenceStatus ;
+    rdfs:comment "p below the (corrected) threshold and mean TCAV score below the random mean: the class score falls in the concept direction." .
+oa:NotSignificant a oa:EvidenceStatus ;
+    rdfs:comment "p not below the (corrected) threshold." .
+oa:NoDomainMatch a owl:Class ;
+    rdfs:comment "Placeholder for a tested concept or class with no counterpart in the ontology." .
+oa:Assessment a owl:Class ; rdfs:subClassOf prov:Entity , earl:Assertion ;
+    rdfs:comment "Result of assessing one class-level explanation against the ontology: the aggregate of all SHACL validation results for that explanation, with one outcome and an alignment score. Aligned with W3C EARL: the assessed class-level explanation is the earl:subject, the ontology's disease definition the earl:test." .
+
+oa:targetClass a owl:ObjectProperty ; rdfs:domain oa:ClassExplanation ;
+    rdfs:comment "Ontology class of the disease the class-level explanation is about." .
+oa:bottleneck a owl:DatatypeProperty ; rdfs:domain oa:ClassExplanation ;
+    rdfs:comment "Network layer at which the concept activation vectors were learned." .
+oa:hasConceptResponse a owl:ObjectProperty ; rdfs:domain oa:ClassExplanation ; rdfs:range oa:ConceptResponse ;
+    rdfs:comment "Every tested concept, whatever its evidence status." .
+oa:positivelySensitiveTo a owl:ObjectProperty ; rdfs:subPropertyOf oa:hasConceptResponse ;
+    rdfs:comment "Responses with status AboveRandom and mean TCAV above the minimum score. Used by the SHACL checks. Means class-level positive sensitivity, not reliance of individual predictions." .
+oa:testedConcept a owl:ObjectProperty ; rdfs:domain oa:ConceptResponse ;
+    rdfs:comment "Ontology class the concept images represent." .
+oa:evidenceStatus a owl:ObjectProperty ; rdfs:domain oa:ConceptResponse ; rdfs:range oa:EvidenceStatus .
+oa:meanTCAV a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:comment "Mean TCAV score over the concept's CAV runs: share of the class's images with positive directional derivative." .
+oa:stdTCAV a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+oa:randomMean a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:comment "Mean TCAV score of the random-vs-random runs (the baseline)." .
+oa:randomStd a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+oa:pValue a owl:DatatypeProperty ; rdfs:range xsd:double ;
+    rdfs:comment "t-test of concept runs against random runs, as in the original TCAV." .
+oa:alphaUsed a owl:DatatypeProperty ; rdfs:range xsd:double ;
+    rdfs:comment "Significance threshold after Bonferroni correction within the concept family." .
+oa:nConceptRuns a owl:DatatypeProperty ; rdfs:range xsd:integer .
+oa:nRandomRuns a owl:DatatypeProperty ; rdfs:range xsd:integer .
+oa:cavAccuracy a owl:DatatypeProperty ; rdfs:range xsd:decimal ;
+    rdfs:comment "Mean test accuracy of the CAV classifiers: how well the concept could be separated from random images at that layer." .
+oa:family a owl:DatatypeProperty ;
+    rdfs:comment "Feature kind of the mapped concept (hasSymptom, hasShape, hasColor), read from the ontology: the class lies under a root bound to that kind in the ontology binding (property range or configured root class)." .
+
+oa:expectsSymptom a owl:ObjectProperty ;
+    rdfs:comment "Flattened from 'D equivalentTo/subClassOf ... hasSymptom some S', or from a named symptom class inside an expectation group (RiceDO: abnormalityGroup some (SpotOnLeaf and ...))." .
+oa:expectsShape a owl:ObjectProperty ;
+    rdfs:comment "Flattened from 'D equivalentTo ... hasShape some Sh'." .
+oa:expectsColor a owl:ObjectProperty ;
+    rdfs:comment "Flattened from 'D equivalentTo ... hasColor some (C1 or ...)'." .
+oa:outcome a owl:DatatypeProperty ; rdfs:domain oa:Assessment ; rdfs:seeAlso earl:outcome ;
+    rdfs:comment "consistent | mixed | suspicious | incomplete | uninformative | non-selective | no expectation." .
+oa:alignment a owl:DatatypeProperty ; rdfs:domain oa:Assessment ;
+    rdfs:comment "Share of positively sensitive symptom and shape concepts that the ontology expects for the target class." .
+
+# Concept provenance
+oa:ConceptImageSet a owl:Class ; rdfs:subClassOf prov:Collection ;
+    rdfs:comment "The set of images used to learn one concept's CAV." .
+oa:ClassImageSet a owl:Class ; rdfs:subClassOf prov:Collection ;
+    rdfs:comment "Images of one disease class from which concept images were derived." .
+oa:conceptImageSet a owl:ObjectProperty ; rdfs:domain oa:ConceptResponse ; rdfs:range oa:ConceptImageSet ;
+    rdfs:comment "The image set a concept response was tested with." .
+oa:represents a owl:ObjectProperty ; rdfs:domain oa:ConceptImageSet ;
+    rdfs:comment "Ontology class the image set is meant to show." .
+oa:generationMethod a owl:DatatypeProperty ; rdfs:domain oa:ConceptImageSet ;
+    rdfs:comment "How the concept images were made (synthetic colour, texture tiles, leaf outline, mask crops, ...)." .
+oa:imagesOfClass a owl:ObjectProperty ; rdfs:domain oa:ClassImageSet ;
+    rdfs:comment "Disease class whose images were used." .
+oa:disjointFromTCAVTargets a owl:DatatypeProperty ; rdfs:domain oa:ConceptImageSet ;
+    rdfs:comment "'true' if the source images are separate from the images TCAV was computed on, 'false' if they overlap, 'unknown'." .
+
+# Generalisation: expectation groups, ontology binding, concept mappings
+oa:ExpectationGroup a owl:Class ;
+    rdfs:comment "Features that the ontology says occur together for one disease, e.g. one RiceDO abnormalityGroup restriction (SpotOnLeaf and hasColor some Brown and hasShape some Oval). Created only for diseases with two or more groups." .
+oa:forDisease a owl:ObjectProperty ; rdfs:domain oa:ExpectationGroup .
+oa:fromAxiom a owl:DatatypeProperty ; rdfs:domain oa:ExpectationGroup ;
+    rdfs:comment "equivalentClass or subClassOf: the kind of OWL axiom the group was read from." .
+oa:completeGroupMatched a owl:DatatypeProperty ; rdfs:domain oa:Assessment ;
+    rdfs:comment "true if, for at least one expectation group with two or more feature kinds, every kind has a positively sensitive concept." .
+
+oa:featureBinding a owl:ObjectProperty ;
+    rdfs:comment "Links the ontology entity to one property that the binding reads as a feature kind." .
+oa:featureRoot a owl:ObjectProperty ;
+    rdfs:comment "Links the ontology entity to one root class whose subclasses are concepts of a feature kind." .
+oa:featureKind a owl:DatatypeProperty ; rdfs:comment "hasSymptom | hasShape | hasColor." .
+oa:property a owl:ObjectProperty ; rdfs:comment "The ontology property bound to a feature kind." .
+oa:rootClass a owl:ObjectProperty ; rdfs:comment "The ontology class bound to a feature kind as a root." .
+oa:bindingName a owl:DatatypeProperty ; rdfs:comment "Name of the ontology binding used for the run." .
+
+oa:TCAVRun a owl:Class ; rdfs:subClassOf prov:Activity ;
+    rdfs:comment "The TCAV computation that produced the class-level explanations; used the model and its layers." .
+oa:AuditRun a owl:Class ; rdfs:subClassOf prov:Activity ;
+    rdfs:comment "One execution of ontoaudit that checked the explanations against the ontology and generated the assessments." .
+
+oa:MappingRun a owl:Class ; rdfs:subClassOf prov:Activity ;
+    rdfs:comment "The step that linked TCAV concept and class names to ontology classes." .
+oa:ConceptMapping a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:comment "One link from a name in the TCAV table to an ontology class, with the rule that produced it." .
+oa:sourceName a owl:DatatypeProperty ; rdfs:domain oa:ConceptMapping .
+oa:nameKind a owl:DatatypeProperty ; rdfs:domain oa:ConceptMapping ; rdfs:comment "concept | class." .
+oa:mappedTo a owl:ObjectProperty ; rdfs:domain oa:ConceptMapping .
+oa:mappingMethod a owl:DatatypeProperty ; rdfs:domain oa:ConceptMapping ;
+    rdfs:comment "manual | exact | label | stripped | stripped+family | contains | fuzzy | none." .
+oa:mappingScore a owl:DatatypeProperty ; rdfs:domain oa:ConceptMapping .
+oa:needsReview a owl:DatatypeProperty ; rdfs:domain oa:ConceptMapping .
+
+oa:UncheckedFeature a oa:CheckCategory ;
+    rdfs:comment "SHACL result category: positive sensitivity to a concept of a feature kind for which the ontology gives the disease no expectation." .
+oa:UndefinedFeature a oa:CheckCategory ;
+    rdfs:comment "SHACL result category: positive sensitivity to a symptom or shape class that the ontology contains but no disease definition uses (e.g. Discoloration in RiceDO v1.2)." .
+oa:NoCompleteGroup a oa:CheckCategory ;
+    rdfs:comment "SHACL result category: the explanation covers no expectation group completely." .
+
+# Former names (before Nov 2026), kept so that older knowledge graphs still resolve
+oa:ClassLevelTCAVProfile owl:equivalentClass oa:ClassExplanation ; owl:deprecated true .
+oa:Verdict owl:equivalentClass oa:Assessment ; owl:deprecated true .
+oa:status owl:equivalentProperty oa:outcome ; owl:deprecated true .
+
+# Model layers, CAVs and image-level provenance
+oa:Layer a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:comment "A named layer (bottleneck) of a model, e.g. InceptionV3 mixed7." .
+oa:layerName a owl:DatatypeProperty ; rdfs:domain oa:Layer ;
+    rdfs:comment "Layer name as used by the framework (Keras layer name)." .
+oa:layerOf a owl:ObjectProperty ; rdfs:domain oa:Layer ; rdfs:range oa:Model .
+oa:atLayer a owl:ObjectProperty ; rdfs:range oa:Layer ;
+    rdfs:comment "Layer at which an explanation or a CAV was computed." .
+oa:CAV a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:comment "Concept activation vector for one concept at one layer of one model; prov:wasDerivedFrom its oa:ConceptImageSet." .
+oa:usedCAV a owl:ObjectProperty ; rdfs:domain oa:ConceptResponse ; rdfs:range oa:CAV .
+oa:ConceptImage a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:comment "One image of a concept image set (prov:hadMember); prov:wasDerivedFrom its oa:SourceImage." .
+oa:SourceImage a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:comment "A dataset image from which concept images were cut or drawn." .
+oa:NearDuplicateGroup a owl:Class ; rdfs:subClassOf prov:Collection ;
+    rdfs:comment "Dataset images that are copies of one photograph (augmentations); split as a whole." .
+oa:DataSplit a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:comment "A train / val / test split of the dataset. The model prov:wasDerivedFrom the training split." .
+oa:inGroup a owl:ObjectProperty ; rdfs:domain oa:SourceImage ; rdfs:range oa:NearDuplicateGroup .
+oa:inSplit a owl:ObjectProperty ; rdfs:domain oa:NearDuplicateGroup ; rdfs:range oa:DataSplit .
+oa:fileName a owl:DatatypeProperty .
+oa:bbox a owl:DatatypeProperty ; rdfs:domain oa:ConceptImage ;
+    rdfs:comment "x,y,width,height of the crop in the source image." .
+oa:sourceSplit a owl:DatatypeProperty ; rdfs:domain oa:ConceptImageSet ;
+    rdfs:comment "A split that the source images of this set come from ('unknown' if not in the split file)." .
+oa:sourcesInTrainingSplit a owl:DatatypeProperty ; rdfs:domain oa:ConceptImageSet ;
+    rdfs:comment "true if any source image is in the split the model was trained on." .
+oa:sourcesInTCAVTargets a owl:DatatypeProperty ; rdfs:domain oa:ConceptImageSet ;
+    rdfs:comment "true if any source image is in the split TCAV was computed on." .
+
+# ---------------------------------------------------------------------------
+# Feature kinds, check categories, assessments and run metadata
+# ---------------------------------------------------------------------------
+oa:VerifiableDisease a owl:Class ;
+    rdfs:comment "Added as a type to every disease class of the ontology for which ontoaudit read an expectation, so that queries can select the diseases it can check." .
+oa:expectsConcept a owl:ObjectProperty ; rdfs:range owl:Class ;
+    rdfs:comment "Any feature class the ontology expects for a disease, whatever its kind; the kind-specific properties (oa:expectsSymptom, oa:expectsShape, oa:expectsColor, oa:expects<Kind>) are used alongside it." .
+
+oa:FeatureRole a owl:Class ;
+    rdfs:comment "Role of a feature kind in the assessment." .
+oa:Decisive a oa:FeatureRole ;
+    rdfs:comment "Features of this kind decide the outcome (by default symptoms and shapes)." .
+oa:Informative a oa:FeatureRole ;
+    rdfs:comment "Features of this kind are reported as Info and scored separately (by default colours)." .
+oa:featureRole a owl:ObjectProperty ; rdfs:range oa:FeatureRole ;
+    rdfs:comment "Role of the feature kind expressed by an oa:expects<Kind> property, e.g. oa:expectsSymptom oa:featureRole oa:Decisive." .
+
+oa:CheckCategory a owl:Class ;
+    rdfs:comment "Type of a SHACL check; each sh:ValidationResult carries one category via oa:category." .
+oa:category a owl:ObjectProperty ; rdfs:range oa:CheckCategory ;
+    rdfs:comment "Check category of a SHACL property shape and of the validation results it produces." .
+oa:IncompleteSymptom a oa:CheckCategory ;
+    rdfs:comment "Warning: the explanation uses none of the disease's own symptoms (Incomplete<Kind> for other decisive kinds)." .
+oa:IncompleteShape a oa:CheckCategory ;
+    rdfs:comment "Warning: the explanation uses none of the disease's own shapes." .
+oa:OtherSymptom a oa:CheckCategory ;
+    rdfs:comment "Violation: the explanation uses a symptom of another disease that is not one of this disease (Other<Kind> for other decisive kinds)." .
+oa:OtherShape a oa:CheckCategory ;
+    rdfs:comment "Violation: the explanation uses a shape of another disease that is not one of this disease." .
+oa:UnexpectedColor a oa:CheckCategory ;
+    rdfs:comment "Info: the explanation uses a colour not listed for the disease (Unexpected<Kind> for other informative kinds)." .
+oa:NoDomainMatch a oa:CheckCategory .
+oa:Uninformative a oa:CheckCategory ;
+    rdfs:comment "Info: the explanation is positively sensitive to no concept." .
+
+oa:about a owl:ObjectProperty ; rdfs:domain oa:Assessment ; rdfs:range oa:ClassExplanation ;
+    rdfs:comment "The class-level explanation an assessment is about." .
+oa:colourAlignment a owl:DatatypeProperty ; rdfs:domain oa:Assessment ; rdfs:range xsd:decimal ;
+    rdfs:comment "Share of the positive concepts of informative kinds (by default colours) that the ontology expects for the disease." .
+oa:sensitiveToOwnSymptom a owl:DatatypeProperty ; rdfs:domain oa:Assessment ; rdfs:range xsd:boolean ;
+    rdfs:comment "Whether the explanation is positively sensitive to an own symptom; one such property per decisive kind (oa:sensitiveToOwn<Kind>)." .
+oa:sensitiveToOwnShape a owl:DatatypeProperty ; rdfs:domain oa:Assessment ; rdfs:range xsd:boolean .
+
+oa:ClassPerformance a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:comment "Classification performance of the model for one class, from a confusion matrix." .
+oa:forClass a owl:ObjectProperty ; rdfs:domain oa:ClassPerformance ;
+    rdfs:comment "Disease class the performance refers to." .
+oa:recall a owl:DatatypeProperty ; rdfs:domain oa:ClassPerformance ; rdfs:range xsd:decimal .
+oa:support a owl:DatatypeProperty ; rdfs:domain oa:ClassPerformance ; rdfs:range xsd:integer ;
+    rdfs:comment "Number of test images of the class." .
+
+oa:model a owl:ObjectProperty ; rdfs:domain oa:ClassExplanation ; rdfs:range oa:Model ;
+    rdfs:comment "Model that the class-level explanation describes." .
+oa:method a owl:DatatypeProperty ; rdfs:domain oa:ClassExplanation ;
+    rdfs:comment "Explanation method, e.g. TCAV." .
+oa:classLabel a owl:DatatypeProperty ;
+    rdfs:comment "Class name as written in the TCAV table or the image dataset." .
+oa:conceptLabel a owl:DatatypeProperty ;
+    rdfs:comment "Concept name as written in the TCAV table." .
+oa:conceptFamily a owl:DatatypeProperty ;
+    rdfs:comment "Concept family as given in the TCAV table (e.g. color, shape, texture)." .
+oa:ontologyIRI a owl:ObjectProperty ;
+    rdfs:comment "IRI of the ontology used by an audit run." .
+oa:significanceRule a owl:DatatypeProperty ; rdfs:domain oa:AuditRun ;
+    rdfs:comment "Significance rule applied, e.g. p < 0.05 / number of concepts in the family." .
+oa:tool a owl:DatatypeProperty ; rdfs:domain oa:AuditRun .
+oa:num_random_runs a owl:DatatypeProperty ; rdfs:domain oa:TCAVRun .
+oa:tcav_alpha_linear a owl:DatatypeProperty ; rdfs:domain oa:TCAVRun .
+oa:architecture a owl:DatatypeProperty ; rdfs:domain oa:Model .
+oa:dataset a owl:DatatypeProperty ; rdfs:domain oa:Model .
+oa:training_strategy a owl:DatatypeProperty ; rdfs:domain oa:Model .

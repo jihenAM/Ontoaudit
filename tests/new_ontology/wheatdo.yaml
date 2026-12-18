@@ -1,0 +1,8 @@
+name: WheatDO
+features:
+  hasSymptom: {properties: [showsSymptom], roots: [Sign]}
+  hasShape:   {properties: [lesionForm],   roots: [Form]}
+  hasColor:   {properties: [lesionTint],   roots: [Tint]}
+group_properties: [occursAs]
+disease_root: WheatDisease
+strip_prefixes: [sym_, shp_, col_]

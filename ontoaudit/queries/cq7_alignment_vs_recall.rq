@@ -1,0 +1,12 @@
+# CQ7. Per disease: mean alignment of its class-level explanations next to the model's recall.
+PREFIX oa: <https://w3id.org/ontoaudit#>
+PREFIX ex: <https://w3id.org/ontoaudit/data/>
+PREFIX sh: <http://www.w3.org/ns/shacl#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+SELECT ?disease (AVG(?a) AS ?meanAlignment) (SAMPLE(?rec) AS ?recall) (SAMPLE(?n) AS ?support) WHERE {
+  ?v oa:about ?e ; oa:alignment ?a .
+  ?e oa:targetClass ?disease ; oa:model ?m .
+  ?p a oa:ClassPerformance ; oa:model ?m ; oa:forClass ?disease ; oa:recall ?rec ; oa:support ?n .
+} GROUP BY ?disease ORDER BY ?meanAlignment

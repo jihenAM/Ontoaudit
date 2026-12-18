@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use ontoaudit, please cite the paper below."
+title: "ontoaudit"
+type: software
+license: MIT
+repository-code: "https://github.com/jihenAM/Ontoaudit"
+version: "1.0-eswc2027"
+authors:
+  - family-names: Amara
+    given-names: Jihen
+    orcid: "https://orcid.org/0000-0003-3675-259X"
+  - family-names: Samuel
+    given-names: Sheeba
+    orcid: "https://orcid.org/0000-0002-7981-8504"
+  - family-names: König-Ries
+    given-names: Birgitta
+    orcid: "https://orcid.org/0000-0002-2382-9722"
+preferred-citation:
+  type: conference-paper
+  title: "Does the Model See the Disease? Ontology-Based Auditing of Concept Explanations for Crop Disease Classifiers"
+  authors:
+    - family-names: Amara
+      given-names: Jihen
+    - family-names: Samuel
+      given-names: Sheeba
+    - family-names: König-Ries
+      given-names: Birgitta
+  conference:
+    name: "European Semantic Web Conference (ESWC 2027), In-Use Track (under review)"
+  year: 2027

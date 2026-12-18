@@ -1,0 +1,6 @@
+# CQ10. How much of the evidence is above random, below random or not significant,
+# per concept family?
+PREFIX oa: <https://w3id.org/ontoaudit#>
+SELECT ?family ?status (COUNT(?r) AS ?n) WHERE {
+  ?r a oa:ConceptResponse ; oa:family ?family ; oa:evidenceStatus ?status .
+} GROUP BY ?family ?status ORDER BY ?family ?status

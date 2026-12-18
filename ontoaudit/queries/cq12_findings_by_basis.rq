@@ -1,0 +1,21 @@
+# CQ12. Agreement with the ontology by concept-image source: how many class-level
+# positive sensitivities rest on concepts made from own-class images, other-class
+# images or class-independent images, and how many of them agree with the ontology?
+PREFIX oa: <https://w3id.org/ontoaudit#>
+# Class of the concept images: from the concept-level provenance table; if none is
+# given, from the class of each source image (image-level provenance), mapped to the ontology.
+PREFIX prov: <http://www.w3.org/ns/prov#>
+SELECT ?basis ?agreesWithOntology (COUNT(?r) AS ?n) WHERE {
+  ?e a oa:ClassExplanation ; oa:targetClass ?disease ; oa:positivelySensitiveTo ?r .
+  ?r oa:testedConcept ?concept ; oa:conceptImageSet ?cs .
+  # a concept image set may come from several classes; it is own-class if one of them is the target
+  BIND(EXISTS { ?cs prov:wasDerivedFrom/oa:imagesOfClass ?disease } ||
+       (NOT EXISTS { ?cs oa:generationMethod ?g1 } &&
+        EXISTS { ?cs prov:hadMember/prov:wasDerivedFrom/oa:classLabel ?l1 .
+                 ?m1 a oa:ConceptMapping ; oa:sourceName ?l1 ; oa:mappedTo ?disease }) AS ?own)
+  BIND(EXISTS { ?cs prov:wasDerivedFrom/oa:imagesOfClass ?any } ||
+       (NOT EXISTS { ?cs oa:generationMethod ?g2 } &&
+        EXISTS { ?cs prov:hadMember/prov:wasDerivedFrom/oa:classLabel ?l2 }) AS ?fromClass)
+  BIND(IF(?own, "own-class images", IF(?fromClass, "other-class images", "class-independent")) AS ?basis)
+  BIND(EXISTS { ?disease oa:expectsConcept ?concept } AS ?agreesWithOntology)
+} GROUP BY ?basis ?agreesWithOntology ORDER BY ?basis ?agreesWithOntology
