@@ -8,10 +8,6 @@ validates the explanations against them, summarises the results in one assessmen
 per model, class and layer, and stores everything, with PROV-O provenance, in an
 RDF knowledge graph that is queried with 16 SPARQL competency questions.
 
-This repository accompanies the paper *Does the Model See the Disease?
-Ontology-Based Auditing of Concept Explanations for Crop Disease Classifiers*
-(ESWC 2027, In-Use track, under review).
-
 ![Motivation: a concept explanation shows what a classifier responds to for a disease, the ontology states what the disease shows, and ontoaudit checks whether the two agree](docs/images/motivation.png)
 
 *(a) A concept explanation can show that a classifier responds to the symptoms of other
