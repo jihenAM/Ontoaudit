@@ -1,6 +1,6 @@
 # ontoaudit
 
-**Ontology-based auditing of concept explanations for crop disease classifiers.**
+**Ontology-based auditing of concept explanations for plant disease classifiers.**
 
 ontoaudit checks class-level TCAV explanations of an image classifier against the
 disease definitions of an OWL ontology. It derives SHACL shapes from the ontology,
